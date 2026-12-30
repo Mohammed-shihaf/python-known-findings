@@ -1,0 +1,16 @@
+# The packages this project asks for itself.
+requests==2.25.0
+jinja2==2.11.2
+flask==1.1.2
+pyyaml==5.3.1
+pygments==2.7.3
+certifi==2022.6.15
+idna==3.3
+markdown2==2.3.8
+httplib2==0.18.1
+babel==2.9.0
+redis==4.5.3
+rsa==4.6
+bleach==3.1.0
+lxml==4.6.2
+gunicorn==20.0.4

@@ -1,0 +1,61 @@
+# Resolved packages. They are only listed here for the dependency checks; nothing installs them.
+requests==2.25.0 --hash=sha256:e786fa28d8c9154e6a4de5d46a1d921b8749f8b74e28bde23768e5e16eece998  # KF-VUL-01 KF-LAG-01
+jinja2==2.11.2  # KF-VUL-02 KF-LAG-02 KF-HSH-01
+flask==1.1.2 --hash=sha256:8a4fdd8936eba2512e9c85df320a37e694c93945b33ef33c89946a340a238557  # KF-VUL-03 KF-LAG-03
+pyyaml==5.3.1  # KF-VUL-04 KF-LAG-04 KF-HSH-02
+pygments==2.7.3 --hash=sha256:f275b6c0909e5dafd2d6269a656aa90fa58ebf4a74f8fcf9053195d226b24a08  # KF-VUL-05 KF-LAG-05
+certifi==2022.6.15  # KF-VUL-06 KF-LAG-06 KF-HSH-03
+idna==3.3 --hash=sha256:84d9dd047ffa80596e0f246e2eab0b391788b0503584e8945f2368256d2735ff  # KF-VUL-07 KF-LAG-07
+markdown2==2.3.8  # KF-VUL-08 KF-LAG-08 KF-HSH-04
+httplib2==0.18.1 --hash=sha256:ca2914b015b6247791c4866782fa6042f495b94401a0f0bd3e1d6e0ba2236782  # KF-VUL-09 KF-LAG-09
+babel==2.9.0  # KF-VUL-10 KF-LAG-10 KF-HSH-05
+redis==4.5.3 --hash=sha256:7df17a0a2b72a4c8895b462dd07616c51b1dcb48fdd7ecb7b6f4bf39ecb2e94e  # KF-VUL-11 KF-LAG-11
+rsa==4.6  # KF-VUL-12 KF-LAG-12 KF-HSH-06
+bleach==3.1.0 --hash=sha256:213336e49e102af26d9cde77dd2d0397afabc5a6bf2fed985dc35b5d1e285a16  # KF-VUL-13 KF-LAG-13
+lxml==4.6.2  # KF-VUL-14 KF-LAG-14 KF-HSH-07
+gunicorn==20.0.4 --hash=sha256:cd4a810dd51bf497552cf3f863b575dabd73d6ad6a91075b65936b151cbf4f9c  # KF-VUL-15 KF-LAG-15
+toml==0.10.2  # KF-OLD-01 KF-HSH-08
+docopt==0.6.2 --hash=sha256:49b3a825280bd66b3aa83585ef59c4a8c82f2c8a522dbe754a8bc8d08c85c491  # KF-OLD-02
+appdirs==1.4.4  # KF-OLD-03 KF-HSH-09
+nose==1.3.7 --hash=sha256:dadcddc0aefbf99eea214e0f1232b94f2fa9bd98fa8353711dacb112bfcbbb2a  # KF-OLD-04
+pytz-deprecation-shim==0.1.0.post0  # KF-OLD-05 KF-HSH-10
+simplegeneric==0.8.1 --hash=sha256:dc972e06094b9af5b855b3df4a646395e43d1c9d0d39ed345b7393560d0b9173  # KF-OLD-06
+pathtools==0.1.2  # KF-OLD-07 KF-HSH-11
+backcall==0.2.0 --hash=sha256:fbbce6a29f263178a1f7915c1940bde0ec2b2a967566fe1c65c1dfb7422bd255  # KF-OLD-08
+pickleshare==0.7.5  # KF-OLD-09 KF-HSH-12
+blessings==1.7 --hash=sha256:caad5211e7ba5afe04367cdd4cfc68fa886e2e08f6f35e76b7387d2109ccea6e  # KF-OLD-10
+unicodecsv==0.14.1  # KF-OLD-11 KF-HSH-13
+ordereddict==1.1 --hash=sha256:1c35b4ac206cef2d24816c89f89cf289dd3d38cf7c449bb3fab7bf6d43f01b1f  # KF-OLD-12
+bunch==1.0.1  # KF-OLD-13 KF-HSH-14
+hexdump==3.3 --hash=sha256:d781a43b0c16ace3f9366aade73e8ad3a7bd5137d58f0b45ab2d3f54876f20db  # KF-OLD-14
+colorama==0.4.6  # KF-OLD-15 KF-HSH-15
+termcolor==1.1.0 --hash=sha256:1d6d69ce66211143803fbc56652b41d73b4a400a2891d7bf7a1cdf4c02de613b  # KF-LAG-16
+texttable==1.6.4  # KF-LAG-17 KF-HSH-16
+wcwidth==0.2.5 --hash=sha256:beb4802a9cebb9144e99086eff703a642a13d6a0052920003a230f3294bbe784  # KF-LAG-18
+entrypoints==0.3  # KF-LAG-19 KF-HSH-17
+decorator==4.4.2 --hash=sha256:41fa54c2a0cc4ba648be4fd43cff00aedf5b9465c9bf18d64325bc225f08f760  # KF-LAG-20
+webencodings==0.5  # KF-LAG-21 KF-HSH-18
+commonmark==0.9.0 --hash=sha256:14c3df31e8c9c463377e287b2a1eefaa6019ab97b22dad36e2f32be59d61d68d  # KF-LAG-22
+roman==3.3  # KF-LAG-23 KF-HSH-19
+pyperclip==1.8.1 --hash=sha256:9abef1e79ce635eb62309ecae02dfb5a3eb952fa7d6dce09c1aef063f81424d3  # KF-LAG-24
+xmltodict==0.12.0  # KF-LAG-25 KF-HSH-20
+funcy==1.17 --hash=sha256:ba7af5e58bfc69321aaf860a1547f18d35e145706b95d1b3c966abc4f0b60309  # KF-LAG-26
+zipp==3.23.0  # KF-LAG-27 KF-HSH-21
+tabulate==0.9.0 --hash=sha256:024ca478df22e9340661486f85298cff5f6dcdba14f3813e8830015b9ed1948f  # KF-LAG-28
+pytz==2025.2  # KF-LAG-29 KF-HSH-22
+more-itertools==10.8.0 --hash=sha256:52d4362373dcf7c52546bc4af9a86ee7c4579df9a8dc268be0a2f949d376cc9b  # KF-LAG-30
+filelock==4.7.0  # KF-HSH-23
+charset-normalizer==3.5.3 --hash=sha256:885f202d6e4e2298bea9802ffc6d8c7dc45394199a8dd9e1492f05fe32dce311
+markupsafe==3.0.4  # KF-HSH-24
+humanize==4.17.0 --hash=sha256:02d0899527760efe18011944f882df4970943b4cdff7b5a0ba7fed43a576ef98
+click==8.5.1  # KF-HSH-25
+attrs==26.1.0 --hash=sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309
+packaging==26.4  # KF-HSH-26
+iniconfig==2.3.1 --hash=sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7
+pluggy==1.7.0  # KF-HSH-27
+platformdirs==4.16.0 --hash=sha256:b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18
+typing-extensions==4.16.0  # KF-HSH-28
+tomli==2.5.0 --hash=sha256:c4dc1c1781f2f716de763d1e9a7b34c6a894e167e291c7c5d16c72f7a9538545
+cachetools==8.0.5  # KF-HSH-29
+tzdata==2026.6 --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec
+beautifulsoup4==4.15.0  # KF-HSH-30

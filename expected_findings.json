@@ -1,0 +1,3971 @@
+{
+ "fixture": "python-known-findings",
+ "planted": 705,
+ "categories": [
+  {
+   "code": "NAM",
+   "name": "Function names that break the naming rule",
+   "planted": 30,
+   "metrics": [
+    "Semantic Consistency Score"
+   ],
+   "issues": [
+    {
+     "id": "KF-NAM-01",
+     "file": "known_findings/naming_rules.py",
+     "line": 4
+    },
+    {
+     "id": "KF-NAM-02",
+     "file": "known_findings/naming_rules.py",
+     "line": 9
+    },
+    {
+     "id": "KF-NAM-03",
+     "file": "known_findings/naming_rules.py",
+     "line": 14
+    },
+    {
+     "id": "KF-NAM-04",
+     "file": "known_findings/naming_rules.py",
+     "line": 19
+    },
+    {
+     "id": "KF-NAM-05",
+     "file": "known_findings/naming_rules.py",
+     "line": 24
+    },
+    {
+     "id": "KF-NAM-06",
+     "file": "known_findings/naming_rules.py",
+     "line": 29
+    },
+    {
+     "id": "KF-NAM-07",
+     "file": "known_findings/naming_rules.py",
+     "line": 34
+    },
+    {
+     "id": "KF-NAM-08",
+     "file": "known_findings/naming_rules.py",
+     "line": 39
+    },
+    {
+     "id": "KF-NAM-09",
+     "file": "known_findings/naming_rules.py",
+     "line": 44
+    },
+    {
+     "id": "KF-NAM-10",
+     "file": "known_findings/naming_rules.py",
+     "line": 49
+    },
+    {
+     "id": "KF-NAM-11",
+     "file": "known_findings/naming_rules.py",
+     "line": 54
+    },
+    {
+     "id": "KF-NAM-12",
+     "file": "known_findings/naming_rules.py",
+     "line": 59
+    },
+    {
+     "id": "KF-NAM-13",
+     "file": "known_findings/naming_rules.py",
+     "line": 64
+    },
+    {
+     "id": "KF-NAM-14",
+     "file": "known_findings/naming_rules.py",
+     "line": 69
+    },
+    {
+     "id": "KF-NAM-15",
+     "file": "known_findings/naming_rules.py",
+     "line": 74
+    },
+    {
+     "id": "KF-NAM-16",
+     "file": "known_findings/naming_rules.py",
+     "line": 79
+    },
+    {
+     "id": "KF-NAM-17",
+     "file": "known_findings/naming_rules.py",
+     "line": 84
+    },
+    {
+     "id": "KF-NAM-18",
+     "file": "known_findings/naming_rules.py",
+     "line": 89
+    },
+    {
+     "id": "KF-NAM-19",
+     "file": "known_findings/naming_rules.py",
+     "line": 94
+    },
+    {
+     "id": "KF-NAM-20",
+     "file": "known_findings/naming_rules.py",
+     "line": 99
+    },
+    {
+     "id": "KF-NAM-21",
+     "file": "known_findings/naming_rules.py",
+     "line": 104
+    },
+    {
+     "id": "KF-NAM-22",
+     "file": "known_findings/naming_rules.py",
+     "line": 109
+    },
+    {
+     "id": "KF-NAM-23",
+     "file": "known_findings/naming_rules.py",
+     "line": 114
+    },
+    {
+     "id": "KF-NAM-24",
+     "file": "known_findings/naming_rules.py",
+     "line": 119
+    },
+    {
+     "id": "KF-NAM-25",
+     "file": "known_findings/naming_rules.py",
+     "line": 124
+    },
+    {
+     "id": "KF-NAM-26",
+     "file": "known_findings/naming_rules.py",
+     "line": 129
+    },
+    {
+     "id": "KF-NAM-27",
+     "file": "known_findings/naming_rules.py",
+     "line": 134
+    },
+    {
+     "id": "KF-NAM-28",
+     "file": "known_findings/naming_rules.py",
+     "line": 139
+    },
+    {
+     "id": "KF-NAM-29",
+     "file": "known_findings/naming_rules.py",
+     "line": 144
+    },
+    {
+     "id": "KF-NAM-30",
+     "file": "known_findings/naming_rules.py",
+     "line": 149
+    }
+   ]
+  },
+  {
+   "code": "FMT",
+   "name": "Lines longer than 100 characters",
+   "planted": 30,
+   "metrics": [
+    "Syntactic Uniformity Score"
+   ],
+   "issues": [
+    {
+     "id": "KF-FMT-01",
+     "file": "known_findings/long_lines.py",
+     "line": 6
+    },
+    {
+     "id": "KF-FMT-02",
+     "file": "known_findings/long_lines.py",
+     "line": 11
+    },
+    {
+     "id": "KF-FMT-03",
+     "file": "known_findings/long_lines.py",
+     "line": 16
+    },
+    {
+     "id": "KF-FMT-04",
+     "file": "known_findings/long_lines.py",
+     "line": 21
+    },
+    {
+     "id": "KF-FMT-05",
+     "file": "known_findings/long_lines.py",
+     "line": 26
+    },
+    {
+     "id": "KF-FMT-06",
+     "file": "known_findings/long_lines.py",
+     "line": 31
+    },
+    {
+     "id": "KF-FMT-07",
+     "file": "known_findings/long_lines.py",
+     "line": 36
+    },
+    {
+     "id": "KF-FMT-08",
+     "file": "known_findings/long_lines.py",
+     "line": 41
+    },
+    {
+     "id": "KF-FMT-09",
+     "file": "known_findings/long_lines.py",
+     "line": 46
+    },
+    {
+     "id": "KF-FMT-10",
+     "file": "known_findings/long_lines.py",
+     "line": 51
+    },
+    {
+     "id": "KF-FMT-11",
+     "file": "known_findings/long_lines.py",
+     "line": 56
+    },
+    {
+     "id": "KF-FMT-12",
+     "file": "known_findings/long_lines.py",
+     "line": 61
+    },
+    {
+     "id": "KF-FMT-13",
+     "file": "known_findings/long_lines.py",
+     "line": 66
+    },
+    {
+     "id": "KF-FMT-14",
+     "file": "known_findings/long_lines.py",
+     "line": 71
+    },
+    {
+     "id": "KF-FMT-15",
+     "file": "known_findings/long_lines.py",
+     "line": 76
+    },
+    {
+     "id": "KF-FMT-16",
+     "file": "known_findings/long_lines.py",
+     "line": 81
+    },
+    {
+     "id": "KF-FMT-17",
+     "file": "known_findings/long_lines.py",
+     "line": 86
+    },
+    {
+     "id": "KF-FMT-18",
+     "file": "known_findings/long_lines.py",
+     "line": 91
+    },
+    {
+     "id": "KF-FMT-19",
+     "file": "known_findings/long_lines.py",
+     "line": 96
+    },
+    {
+     "id": "KF-FMT-20",
+     "file": "known_findings/long_lines.py",
+     "line": 101
+    },
+    {
+     "id": "KF-FMT-21",
+     "file": "known_findings/long_lines.py",
+     "line": 106
+    },
+    {
+     "id": "KF-FMT-22",
+     "file": "known_findings/long_lines.py",
+     "line": 111
+    },
+    {
+     "id": "KF-FMT-23",
+     "file": "known_findings/long_lines.py",
+     "line": 116
+    },
+    {
+     "id": "KF-FMT-24",
+     "file": "known_findings/long_lines.py",
+     "line": 121
+    },
+    {
+     "id": "KF-FMT-25",
+     "file": "known_findings/long_lines.py",
+     "line": 126
+    },
+    {
+     "id": "KF-FMT-26",
+     "file": "known_findings/long_lines.py",
+     "line": 131
+    },
+    {
+     "id": "KF-FMT-27",
+     "file": "known_findings/long_lines.py",
+     "line": 136
+    },
+    {
+     "id": "KF-FMT-28",
+     "file": "known_findings/long_lines.py",
+     "line": 141
+    },
+    {
+     "id": "KF-FMT-29",
+     "file": "known_findings/long_lines.py",
+     "line": 146
+    },
+    {
+     "id": "KF-FMT-30",
+     "file": "known_findings/long_lines.py",
+     "line": 151
+    }
+   ]
+  },
+  {
+   "code": "ARG",
+   "name": "Functions with ten arguments (the limit is nine)",
+   "planted": 15,
+   "metrics": [
+    "Structural Threshold Monitoring"
+   ],
+   "issues": [
+    {
+     "id": "KF-ARG-01",
+     "file": "known_findings/many_arguments.py",
+     "line": 4
+    },
+    {
+     "id": "KF-ARG-02",
+     "file": "known_findings/many_arguments.py",
+     "line": 9
+    },
+    {
+     "id": "KF-ARG-03",
+     "file": "known_findings/many_arguments.py",
+     "line": 14
+    },
+    {
+     "id": "KF-ARG-04",
+     "file": "known_findings/many_arguments.py",
+     "line": 19
+    },
+    {
+     "id": "KF-ARG-05",
+     "file": "known_findings/many_arguments.py",
+     "line": 24
+    },
+    {
+     "id": "KF-ARG-06",
+     "file": "known_findings/many_arguments.py",
+     "line": 29
+    },
+    {
+     "id": "KF-ARG-07",
+     "file": "known_findings/many_arguments.py",
+     "line": 34
+    },
+    {
+     "id": "KF-ARG-08",
+     "file": "known_findings/many_arguments.py",
+     "line": 39
+    },
+    {
+     "id": "KF-ARG-09",
+     "file": "known_findings/many_arguments.py",
+     "line": 44
+    },
+    {
+     "id": "KF-ARG-10",
+     "file": "known_findings/many_arguments.py",
+     "line": 49
+    },
+    {
+     "id": "KF-ARG-11",
+     "file": "known_findings/many_arguments.py",
+     "line": 54
+    },
+    {
+     "id": "KF-ARG-12",
+     "file": "known_findings/many_arguments.py",
+     "line": 59
+    },
+    {
+     "id": "KF-ARG-13",
+     "file": "known_findings/many_arguments.py",
+     "line": 64
+    },
+    {
+     "id": "KF-ARG-14",
+     "file": "known_findings/many_arguments.py",
+     "line": 69
+    },
+    {
+     "id": "KF-ARG-15",
+     "file": "known_findings/many_arguments.py",
+     "line": 74
+    }
+   ]
+  },
+  {
+   "code": "ERR",
+   "name": "Names that are used but never defined",
+   "planted": 15,
+   "metrics": [
+    "Impact Prioritization",
+    "Aggregated Risk Assessment"
+   ],
+   "issues": [
+    {
+     "id": "KF-ERR-01",
+     "file": "known_findings/broken_names.py",
+     "line": 6
+    },
+    {
+     "id": "KF-ERR-02",
+     "file": "known_findings/broken_names.py",
+     "line": 11
+    },
+    {
+     "id": "KF-ERR-03",
+     "file": "known_findings/broken_names.py",
+     "line": 16
+    },
+    {
+     "id": "KF-ERR-04",
+     "file": "known_findings/broken_names.py",
+     "line": 21
+    },
+    {
+     "id": "KF-ERR-05",
+     "file": "known_findings/broken_names.py",
+     "line": 26
+    },
+    {
+     "id": "KF-ERR-06",
+     "file": "known_findings/broken_names.py",
+     "line": 31
+    },
+    {
+     "id": "KF-ERR-07",
+     "file": "known_findings/broken_names.py",
+     "line": 36
+    },
+    {
+     "id": "KF-ERR-08",
+     "file": "known_findings/broken_names.py",
+     "line": 41
+    },
+    {
+     "id": "KF-ERR-09",
+     "file": "known_findings/broken_names.py",
+     "line": 46
+    },
+    {
+     "id": "KF-ERR-10",
+     "file": "known_findings/broken_names.py",
+     "line": 51
+    },
+    {
+     "id": "KF-ERR-11",
+     "file": "known_findings/broken_names.py",
+     "line": 56
+    },
+    {
+     "id": "KF-ERR-12",
+     "file": "known_findings/broken_names.py",
+     "line": 61
+    },
+    {
+     "id": "KF-ERR-13",
+     "file": "known_findings/broken_names.py",
+     "line": 66
+    },
+    {
+     "id": "KF-ERR-14",
+     "file": "known_findings/broken_names.py",
+     "line": 71
+    },
+    {
+     "id": "KF-ERR-15",
+     "file": "known_findings/broken_names.py",
+     "line": 76
+    }
+   ]
+  },
+  {
+   "code": "SUP",
+   "name": "Lint warnings switched off in the code",
+   "planted": 15,
+   "metrics": [
+    "Accuracy Tuning"
+   ],
+   "issues": [
+    {
+     "id": "KF-SUP-01",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 6
+    },
+    {
+     "id": "KF-SUP-02",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 12
+    },
+    {
+     "id": "KF-SUP-03",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 18
+    },
+    {
+     "id": "KF-SUP-04",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 24
+    },
+    {
+     "id": "KF-SUP-05",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 30
+    },
+    {
+     "id": "KF-SUP-06",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 36
+    },
+    {
+     "id": "KF-SUP-07",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 42
+    },
+    {
+     "id": "KF-SUP-08",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 48
+    },
+    {
+     "id": "KF-SUP-09",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 54
+    },
+    {
+     "id": "KF-SUP-10",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 60
+    },
+    {
+     "id": "KF-SUP-11",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 66
+    },
+    {
+     "id": "KF-SUP-12",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 72
+    },
+    {
+     "id": "KF-SUP-13",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 78
+    },
+    {
+     "id": "KF-SUP-14",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 84
+    },
+    {
+     "id": "KF-SUP-15",
+     "file": "known_findings/suppressed_warnings.py",
+     "line": 90
+    }
+   ]
+  },
+  {
+   "code": "RUL",
+   "name": "Lint rules of the project itself",
+   "planted": 15,
+   "metrics": [
+    "Project-Specific Enforcement"
+   ],
+   "issues": [
+    {
+     "id": "KF-RUL-01",
+     "file": "tests/project_lint_rules.py",
+     "line": 11
+    },
+    {
+     "id": "KF-RUL-02",
+     "file": "tests/project_lint_rules.py",
+     "line": 12
+    },
+    {
+     "id": "KF-RUL-03",
+     "file": "tests/project_lint_rules.py",
+     "line": 13
+    },
+    {
+     "id": "KF-RUL-04",
+     "file": "tests/project_lint_rules.py",
+     "line": 14
+    },
+    {
+     "id": "KF-RUL-05",
+     "file": "tests/project_lint_rules.py",
+     "line": 15
+    },
+    {
+     "id": "KF-RUL-06",
+     "file": "tests/project_lint_rules.py",
+     "line": 16
+    },
+    {
+     "id": "KF-RUL-07",
+     "file": "tests/project_lint_rules.py",
+     "line": 17
+    },
+    {
+     "id": "KF-RUL-08",
+     "file": "tests/project_lint_rules.py",
+     "line": 18
+    },
+    {
+     "id": "KF-RUL-09",
+     "file": "tests/project_lint_rules.py",
+     "line": 19
+    },
+    {
+     "id": "KF-RUL-10",
+     "file": "tests/project_lint_rules.py",
+     "line": 20
+    },
+    {
+     "id": "KF-RUL-11",
+     "file": "tests/project_lint_rules.py",
+     "line": 21
+    },
+    {
+     "id": "KF-RUL-12",
+     "file": "tests/project_lint_rules.py",
+     "line": 22
+    },
+    {
+     "id": "KF-RUL-13",
+     "file": "tests/project_lint_rules.py",
+     "line": 23
+    },
+    {
+     "id": "KF-RUL-14",
+     "file": "tests/project_lint_rules.py",
+     "line": 24
+    },
+    {
+     "id": "KF-RUL-15",
+     "file": "tests/project_lint_rules.py",
+     "line": 25
+    }
+   ]
+  },
+  {
+   "code": "OPT",
+   "name": "Lint options that do not exist (of 30 options)",
+   "planted": 15,
+   "metrics": [
+    "Environment Standardization"
+   ],
+   "issues": [
+    {
+     "id": "KF-OPT-01",
+     "file": ".pylintrc",
+     "line": 23
+    },
+    {
+     "id": "KF-OPT-02",
+     "file": ".pylintrc",
+     "line": 24
+    },
+    {
+     "id": "KF-OPT-03",
+     "file": ".pylintrc",
+     "line": 25
+    },
+    {
+     "id": "KF-OPT-04",
+     "file": ".pylintrc",
+     "line": 26
+    },
+    {
+     "id": "KF-OPT-05",
+     "file": ".pylintrc",
+     "line": 27
+    },
+    {
+     "id": "KF-OPT-06",
+     "file": ".pylintrc",
+     "line": 28
+    },
+    {
+     "id": "KF-OPT-07",
+     "file": ".pylintrc",
+     "line": 29
+    },
+    {
+     "id": "KF-OPT-08",
+     "file": ".pylintrc",
+     "line": 30
+    },
+    {
+     "id": "KF-OPT-09",
+     "file": ".pylintrc",
+     "line": 31
+    },
+    {
+     "id": "KF-OPT-10",
+     "file": ".pylintrc",
+     "line": 32
+    },
+    {
+     "id": "KF-OPT-11",
+     "file": ".pylintrc",
+     "line": 33
+    },
+    {
+     "id": "KF-OPT-12",
+     "file": ".pylintrc",
+     "line": 34
+    },
+    {
+     "id": "KF-OPT-13",
+     "file": ".pylintrc",
+     "line": 35
+    },
+    {
+     "id": "KF-OPT-14",
+     "file": ".pylintrc",
+     "line": 36
+    },
+    {
+     "id": "KF-OPT-15",
+     "file": ".pylintrc",
+     "line": 37
+    }
+   ]
+  },
+  {
+   "code": "JOB",
+   "name": "CI jobs that check style without pylint (of 30 jobs)",
+   "planted": 15,
+   "metrics": [
+    "Automated Gatekeeping"
+   ],
+   "issues": [
+    {
+     "id": "KF-JOB-01",
+     "file": ".github/workflows/checks.yml",
+     "line": 8
+    },
+    {
+     "id": "KF-JOB-02",
+     "file": ".github/workflows/checks.yml",
+     "line": 13
+    },
+    {
+     "id": "KF-JOB-03",
+     "file": ".github/workflows/checks.yml",
+     "line": 18
+    },
+    {
+     "id": "KF-JOB-04",
+     "file": ".github/workflows/checks.yml",
+     "line": 23
+    },
+    {
+     "id": "KF-JOB-05",
+     "file": ".github/workflows/checks.yml",
+     "line": 28
+    },
+    {
+     "id": "KF-JOB-06",
+     "file": ".github/workflows/checks.yml",
+     "line": 33
+    },
+    {
+     "id": "KF-JOB-07",
+     "file": ".github/workflows/checks.yml",
+     "line": 38
+    },
+    {
+     "id": "KF-JOB-08",
+     "file": ".github/workflows/checks.yml",
+     "line": 43
+    },
+    {
+     "id": "KF-JOB-09",
+     "file": ".github/workflows/checks.yml",
+     "line": 48
+    },
+    {
+     "id": "KF-JOB-10",
+     "file": ".github/workflows/checks.yml",
+     "line": 53
+    },
+    {
+     "id": "KF-JOB-11",
+     "file": ".github/workflows/checks.yml",
+     "line": 58
+    },
+    {
+     "id": "KF-JOB-12",
+     "file": ".github/workflows/checks.yml",
+     "line": 63
+    },
+    {
+     "id": "KF-JOB-13",
+     "file": ".github/workflows/checks.yml",
+     "line": 68
+    },
+    {
+     "id": "KF-JOB-14",
+     "file": ".github/workflows/checks.yml",
+     "line": 73
+    },
+    {
+     "id": "KF-JOB-15",
+     "file": ".github/workflows/checks.yml",
+     "line": 78
+    }
+   ]
+  },
+  {
+   "code": "SEC",
+   "name": "Practices that break a security rule",
+   "planted": 15,
+   "metrics": [
+    "Best Practice Compliance"
+   ],
+   "issues": [
+    {
+     "id": "KF-SEC-01",
+     "file": "known_findings/security_samples.py",
+     "line": 15
+    },
+    {
+     "id": "KF-SEC-02",
+     "file": "known_findings/security_samples.py",
+     "line": 20
+    },
+    {
+     "id": "KF-SEC-03",
+     "file": "known_findings/security_samples.py",
+     "line": 26
+    },
+    {
+     "id": "KF-SEC-04",
+     "file": "known_findings/security_samples.py",
+     "line": 31
+    },
+    {
+     "id": "KF-SEC-05",
+     "file": "known_findings/security_samples.py",
+     "line": 36
+    },
+    {
+     "id": "KF-SEC-06",
+     "file": "known_findings/security_samples.py",
+     "line": 41
+    },
+    {
+     "id": "KF-SEC-07",
+     "file": "known_findings/security_samples.py",
+     "line": 46
+    },
+    {
+     "id": "KF-SEC-08",
+     "file": "known_findings/security_samples.py",
+     "line": 51
+    },
+    {
+     "id": "KF-SEC-09",
+     "file": "known_findings/security_samples.py",
+     "line": 56
+    },
+    {
+     "id": "KF-SEC-10",
+     "file": "known_findings/security_samples.py",
+     "line": 62
+    },
+    {
+     "id": "KF-SEC-11",
+     "file": "known_findings/security_samples.py",
+     "line": 67
+    },
+    {
+     "id": "KF-SEC-12",
+     "file": "known_findings/security_samples.py",
+     "line": 72
+    },
+    {
+     "id": "KF-SEC-13",
+     "file": "known_findings/security_samples.py",
+     "line": 77
+    },
+    {
+     "id": "KF-SEC-14",
+     "file": "known_findings/security_samples.py",
+     "line": 82
+    },
+    {
+     "id": "KF-SEC-15",
+     "file": "known_findings/security_samples.py",
+     "line": 87
+    }
+   ]
+  },
+  {
+   "code": "INP",
+   "name": "Inputs that reach open() without a check (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Entry Point Sanitization",
+    "Exploit Surface Identification"
+   ],
+   "issues": [
+    {
+     "id": "KF-INP-01",
+     "file": "known_findings/entry_points.py",
+     "line": 8
+    },
+    {
+     "id": "KF-INP-02",
+     "file": "known_findings/entry_points.py",
+     "line": 13
+    },
+    {
+     "id": "KF-INP-03",
+     "file": "known_findings/entry_points.py",
+     "line": 18
+    },
+    {
+     "id": "KF-INP-04",
+     "file": "known_findings/entry_points.py",
+     "line": 23
+    },
+    {
+     "id": "KF-INP-05",
+     "file": "known_findings/entry_points.py",
+     "line": 28
+    },
+    {
+     "id": "KF-INP-06",
+     "file": "known_findings/entry_points.py",
+     "line": 33
+    },
+    {
+     "id": "KF-INP-07",
+     "file": "known_findings/entry_points.py",
+     "line": 38
+    },
+    {
+     "id": "KF-INP-08",
+     "file": "known_findings/entry_points.py",
+     "line": 43
+    },
+    {
+     "id": "KF-INP-09",
+     "file": "known_findings/entry_points.py",
+     "line": 48
+    },
+    {
+     "id": "KF-INP-10",
+     "file": "known_findings/entry_points.py",
+     "line": 53
+    },
+    {
+     "id": "KF-INP-11",
+     "file": "known_findings/entry_points.py",
+     "line": 58
+    },
+    {
+     "id": "KF-INP-12",
+     "file": "known_findings/entry_points.py",
+     "line": 63
+    },
+    {
+     "id": "KF-INP-13",
+     "file": "known_findings/entry_points.py",
+     "line": 68
+    },
+    {
+     "id": "KF-INP-14",
+     "file": "known_findings/entry_points.py",
+     "line": 73
+    },
+    {
+     "id": "KF-INP-15",
+     "file": "known_findings/entry_points.py",
+     "line": 78
+    }
+   ]
+  },
+  {
+   "code": "LEK",
+   "name": "Secrets that are printed (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Sensitive Information Tracking"
+   ],
+   "issues": [
+    {
+     "id": "KF-LEK-01",
+     "file": "known_findings/secret_outputs.py",
+     "line": 8
+    },
+    {
+     "id": "KF-LEK-02",
+     "file": "known_findings/secret_outputs.py",
+     "line": 13
+    },
+    {
+     "id": "KF-LEK-03",
+     "file": "known_findings/secret_outputs.py",
+     "line": 18
+    },
+    {
+     "id": "KF-LEK-04",
+     "file": "known_findings/secret_outputs.py",
+     "line": 23
+    },
+    {
+     "id": "KF-LEK-05",
+     "file": "known_findings/secret_outputs.py",
+     "line": 28
+    },
+    {
+     "id": "KF-LEK-06",
+     "file": "known_findings/secret_outputs.py",
+     "line": 33
+    },
+    {
+     "id": "KF-LEK-07",
+     "file": "known_findings/secret_outputs.py",
+     "line": 38
+    },
+    {
+     "id": "KF-LEK-08",
+     "file": "known_findings/secret_outputs.py",
+     "line": 43
+    },
+    {
+     "id": "KF-LEK-09",
+     "file": "known_findings/secret_outputs.py",
+     "line": 48
+    },
+    {
+     "id": "KF-LEK-10",
+     "file": "known_findings/secret_outputs.py",
+     "line": 53
+    },
+    {
+     "id": "KF-LEK-11",
+     "file": "known_findings/secret_outputs.py",
+     "line": 58
+    },
+    {
+     "id": "KF-LEK-12",
+     "file": "known_findings/secret_outputs.py",
+     "line": 63
+    },
+    {
+     "id": "KF-LEK-13",
+     "file": "known_findings/secret_outputs.py",
+     "line": 68
+    },
+    {
+     "id": "KF-LEK-14",
+     "file": "known_findings/secret_outputs.py",
+     "line": 73
+    },
+    {
+     "id": "KF-LEK-15",
+     "file": "known_findings/secret_outputs.py",
+     "line": 78
+    }
+   ]
+  },
+  {
+   "code": "ACC",
+   "name": "File deletions without a permission check (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Access Control Verification"
+   ],
+   "issues": [
+    {
+     "id": "KF-ACC-01",
+     "file": "known_findings/access_checks.py",
+     "line": 14
+    },
+    {
+     "id": "KF-ACC-02",
+     "file": "known_findings/access_checks.py",
+     "line": 19
+    },
+    {
+     "id": "KF-ACC-03",
+     "file": "known_findings/access_checks.py",
+     "line": 24
+    },
+    {
+     "id": "KF-ACC-04",
+     "file": "known_findings/access_checks.py",
+     "line": 29
+    },
+    {
+     "id": "KF-ACC-05",
+     "file": "known_findings/access_checks.py",
+     "line": 34
+    },
+    {
+     "id": "KF-ACC-06",
+     "file": "known_findings/access_checks.py",
+     "line": 39
+    },
+    {
+     "id": "KF-ACC-07",
+     "file": "known_findings/access_checks.py",
+     "line": 44
+    },
+    {
+     "id": "KF-ACC-08",
+     "file": "known_findings/access_checks.py",
+     "line": 49
+    },
+    {
+     "id": "KF-ACC-09",
+     "file": "known_findings/access_checks.py",
+     "line": 54
+    },
+    {
+     "id": "KF-ACC-10",
+     "file": "known_findings/access_checks.py",
+     "line": 59
+    },
+    {
+     "id": "KF-ACC-11",
+     "file": "known_findings/access_checks.py",
+     "line": 64
+    },
+    {
+     "id": "KF-ACC-12",
+     "file": "known_findings/access_checks.py",
+     "line": 69
+    },
+    {
+     "id": "KF-ACC-13",
+     "file": "known_findings/access_checks.py",
+     "line": 74
+    },
+    {
+     "id": "KF-ACC-14",
+     "file": "known_findings/access_checks.py",
+     "line": 79
+    },
+    {
+     "id": "KF-ACC-15",
+     "file": "known_findings/access_checks.py",
+     "line": 84
+    }
+   ]
+  },
+  {
+   "code": "VUL",
+   "name": "Packages with a known weakness (of 60)",
+   "planted": 15,
+   "metrics": [
+    "Supply Chain Security",
+    "Known CVE Count",
+    "Mitigation Effort Ranking"
+   ],
+   "issues": [
+    {
+     "id": "KF-VUL-01",
+     "file": "requirements.lock",
+     "line": 2
+    },
+    {
+     "id": "KF-VUL-02",
+     "file": "requirements.lock",
+     "line": 3
+    },
+    {
+     "id": "KF-VUL-03",
+     "file": "requirements.lock",
+     "line": 4
+    },
+    {
+     "id": "KF-VUL-04",
+     "file": "requirements.lock",
+     "line": 5
+    },
+    {
+     "id": "KF-VUL-05",
+     "file": "requirements.lock",
+     "line": 6
+    },
+    {
+     "id": "KF-VUL-06",
+     "file": "requirements.lock",
+     "line": 7
+    },
+    {
+     "id": "KF-VUL-07",
+     "file": "requirements.lock",
+     "line": 8
+    },
+    {
+     "id": "KF-VUL-08",
+     "file": "requirements.lock",
+     "line": 9
+    },
+    {
+     "id": "KF-VUL-09",
+     "file": "requirements.lock",
+     "line": 10
+    },
+    {
+     "id": "KF-VUL-10",
+     "file": "requirements.lock",
+     "line": 11
+    },
+    {
+     "id": "KF-VUL-11",
+     "file": "requirements.lock",
+     "line": 12
+    },
+    {
+     "id": "KF-VUL-12",
+     "file": "requirements.lock",
+     "line": 13
+    },
+    {
+     "id": "KF-VUL-13",
+     "file": "requirements.lock",
+     "line": 14
+    },
+    {
+     "id": "KF-VUL-14",
+     "file": "requirements.lock",
+     "line": 15
+    },
+    {
+     "id": "KF-VUL-15",
+     "file": "requirements.lock",
+     "line": 16
+    }
+   ]
+  },
+  {
+   "code": "OLD",
+   "name": "Packages without a release for more than two years (of 60)",
+   "planted": 15,
+   "metrics": [
+    "Community Vitality Tracking"
+   ],
+   "issues": [
+    {
+     "id": "KF-OLD-01",
+     "file": "requirements.lock",
+     "line": 17
+    },
+    {
+     "id": "KF-OLD-02",
+     "file": "requirements.lock",
+     "line": 18
+    },
+    {
+     "id": "KF-OLD-03",
+     "file": "requirements.lock",
+     "line": 19
+    },
+    {
+     "id": "KF-OLD-04",
+     "file": "requirements.lock",
+     "line": 20
+    },
+    {
+     "id": "KF-OLD-05",
+     "file": "requirements.lock",
+     "line": 21
+    },
+    {
+     "id": "KF-OLD-06",
+     "file": "requirements.lock",
+     "line": 22
+    },
+    {
+     "id": "KF-OLD-07",
+     "file": "requirements.lock",
+     "line": 23
+    },
+    {
+     "id": "KF-OLD-08",
+     "file": "requirements.lock",
+     "line": 24
+    },
+    {
+     "id": "KF-OLD-09",
+     "file": "requirements.lock",
+     "line": 25
+    },
+    {
+     "id": "KF-OLD-10",
+     "file": "requirements.lock",
+     "line": 26
+    },
+    {
+     "id": "KF-OLD-11",
+     "file": "requirements.lock",
+     "line": 27
+    },
+    {
+     "id": "KF-OLD-12",
+     "file": "requirements.lock",
+     "line": 28
+    },
+    {
+     "id": "KF-OLD-13",
+     "file": "requirements.lock",
+     "line": 29
+    },
+    {
+     "id": "KF-OLD-14",
+     "file": "requirements.lock",
+     "line": 30
+    },
+    {
+     "id": "KF-OLD-15",
+     "file": "requirements.lock",
+     "line": 31
+    }
+   ]
+  },
+  {
+   "code": "LAG",
+   "name": "Packages with a newer version (of 60)",
+   "planted": 30,
+   "metrics": [
+    "Version Lag Assessment"
+   ],
+   "issues": [
+    {
+     "id": "KF-LAG-01",
+     "file": "requirements.lock",
+     "line": 2
+    },
+    {
+     "id": "KF-LAG-02",
+     "file": "requirements.lock",
+     "line": 3
+    },
+    {
+     "id": "KF-LAG-03",
+     "file": "requirements.lock",
+     "line": 4
+    },
+    {
+     "id": "KF-LAG-04",
+     "file": "requirements.lock",
+     "line": 5
+    },
+    {
+     "id": "KF-LAG-05",
+     "file": "requirements.lock",
+     "line": 6
+    },
+    {
+     "id": "KF-LAG-06",
+     "file": "requirements.lock",
+     "line": 7
+    },
+    {
+     "id": "KF-LAG-07",
+     "file": "requirements.lock",
+     "line": 8
+    },
+    {
+     "id": "KF-LAG-08",
+     "file": "requirements.lock",
+     "line": 9
+    },
+    {
+     "id": "KF-LAG-09",
+     "file": "requirements.lock",
+     "line": 10
+    },
+    {
+     "id": "KF-LAG-10",
+     "file": "requirements.lock",
+     "line": 11
+    },
+    {
+     "id": "KF-LAG-11",
+     "file": "requirements.lock",
+     "line": 12
+    },
+    {
+     "id": "KF-LAG-12",
+     "file": "requirements.lock",
+     "line": 13
+    },
+    {
+     "id": "KF-LAG-13",
+     "file": "requirements.lock",
+     "line": 14
+    },
+    {
+     "id": "KF-LAG-14",
+     "file": "requirements.lock",
+     "line": 15
+    },
+    {
+     "id": "KF-LAG-15",
+     "file": "requirements.lock",
+     "line": 16
+    },
+    {
+     "id": "KF-LAG-16",
+     "file": "requirements.lock",
+     "line": 32
+    },
+    {
+     "id": "KF-LAG-17",
+     "file": "requirements.lock",
+     "line": 33
+    },
+    {
+     "id": "KF-LAG-18",
+     "file": "requirements.lock",
+     "line": 34
+    },
+    {
+     "id": "KF-LAG-19",
+     "file": "requirements.lock",
+     "line": 35
+    },
+    {
+     "id": "KF-LAG-20",
+     "file": "requirements.lock",
+     "line": 36
+    },
+    {
+     "id": "KF-LAG-21",
+     "file": "requirements.lock",
+     "line": 37
+    },
+    {
+     "id": "KF-LAG-22",
+     "file": "requirements.lock",
+     "line": 38
+    },
+    {
+     "id": "KF-LAG-23",
+     "file": "requirements.lock",
+     "line": 39
+    },
+    {
+     "id": "KF-LAG-24",
+     "file": "requirements.lock",
+     "line": 40
+    },
+    {
+     "id": "KF-LAG-25",
+     "file": "requirements.lock",
+     "line": 41
+    },
+    {
+     "id": "KF-LAG-26",
+     "file": "requirements.lock",
+     "line": 42
+    },
+    {
+     "id": "KF-LAG-27",
+     "file": "requirements.lock",
+     "line": 43
+    },
+    {
+     "id": "KF-LAG-28",
+     "file": "requirements.lock",
+     "line": 44
+    },
+    {
+     "id": "KF-LAG-29",
+     "file": "requirements.lock",
+     "line": 45
+    },
+    {
+     "id": "KF-LAG-30",
+     "file": "requirements.lock",
+     "line": 46
+    }
+   ]
+  },
+  {
+   "code": "HSH",
+   "name": "Lock entries without a hash (of 60)",
+   "planted": 30,
+   "metrics": [
+    "Trust Integrity Verification"
+   ],
+   "issues": [
+    {
+     "id": "KF-HSH-01",
+     "file": "requirements.lock",
+     "line": 3
+    },
+    {
+     "id": "KF-HSH-02",
+     "file": "requirements.lock",
+     "line": 5
+    },
+    {
+     "id": "KF-HSH-03",
+     "file": "requirements.lock",
+     "line": 7
+    },
+    {
+     "id": "KF-HSH-04",
+     "file": "requirements.lock",
+     "line": 9
+    },
+    {
+     "id": "KF-HSH-05",
+     "file": "requirements.lock",
+     "line": 11
+    },
+    {
+     "id": "KF-HSH-06",
+     "file": "requirements.lock",
+     "line": 13
+    },
+    {
+     "id": "KF-HSH-07",
+     "file": "requirements.lock",
+     "line": 15
+    },
+    {
+     "id": "KF-HSH-08",
+     "file": "requirements.lock",
+     "line": 17
+    },
+    {
+     "id": "KF-HSH-09",
+     "file": "requirements.lock",
+     "line": 19
+    },
+    {
+     "id": "KF-HSH-10",
+     "file": "requirements.lock",
+     "line": 21
+    },
+    {
+     "id": "KF-HSH-11",
+     "file": "requirements.lock",
+     "line": 23
+    },
+    {
+     "id": "KF-HSH-12",
+     "file": "requirements.lock",
+     "line": 25
+    },
+    {
+     "id": "KF-HSH-13",
+     "file": "requirements.lock",
+     "line": 27
+    },
+    {
+     "id": "KF-HSH-14",
+     "file": "requirements.lock",
+     "line": 29
+    },
+    {
+     "id": "KF-HSH-15",
+     "file": "requirements.lock",
+     "line": 31
+    },
+    {
+     "id": "KF-HSH-16",
+     "file": "requirements.lock",
+     "line": 33
+    },
+    {
+     "id": "KF-HSH-17",
+     "file": "requirements.lock",
+     "line": 35
+    },
+    {
+     "id": "KF-HSH-18",
+     "file": "requirements.lock",
+     "line": 37
+    },
+    {
+     "id": "KF-HSH-19",
+     "file": "requirements.lock",
+     "line": 39
+    },
+    {
+     "id": "KF-HSH-20",
+     "file": "requirements.lock",
+     "line": 41
+    },
+    {
+     "id": "KF-HSH-21",
+     "file": "requirements.lock",
+     "line": 43
+    },
+    {
+     "id": "KF-HSH-22",
+     "file": "requirements.lock",
+     "line": 45
+    },
+    {
+     "id": "KF-HSH-23",
+     "file": "requirements.lock",
+     "line": 47
+    },
+    {
+     "id": "KF-HSH-24",
+     "file": "requirements.lock",
+     "line": 49
+    },
+    {
+     "id": "KF-HSH-25",
+     "file": "requirements.lock",
+     "line": 51
+    },
+    {
+     "id": "KF-HSH-26",
+     "file": "requirements.lock",
+     "line": 53
+    },
+    {
+     "id": "KF-HSH-27",
+     "file": "requirements.lock",
+     "line": 55
+    },
+    {
+     "id": "KF-HSH-28",
+     "file": "requirements.lock",
+     "line": 57
+    },
+    {
+     "id": "KF-HSH-29",
+     "file": "requirements.lock",
+     "line": 59
+    },
+    {
+     "id": "KF-HSH-30",
+     "file": "requirements.lock",
+     "line": 61
+    }
+   ]
+  },
+  {
+   "code": "NEV",
+   "name": "Functions that no test calls",
+   "planted": 15,
+   "metrics": [
+    "Test Case Granularity"
+   ],
+   "issues": [
+    {
+     "id": "KF-NEV-01",
+     "file": "known_findings/never_called.py",
+     "line": 4
+    },
+    {
+     "id": "KF-NEV-02",
+     "file": "known_findings/never_called.py",
+     "line": 9
+    },
+    {
+     "id": "KF-NEV-03",
+     "file": "known_findings/never_called.py",
+     "line": 14
+    },
+    {
+     "id": "KF-NEV-04",
+     "file": "known_findings/never_called.py",
+     "line": 19
+    },
+    {
+     "id": "KF-NEV-05",
+     "file": "known_findings/never_called.py",
+     "line": 24
+    },
+    {
+     "id": "KF-NEV-06",
+     "file": "known_findings/never_called.py",
+     "line": 29
+    },
+    {
+     "id": "KF-NEV-07",
+     "file": "known_findings/never_called.py",
+     "line": 34
+    },
+    {
+     "id": "KF-NEV-08",
+     "file": "known_findings/never_called.py",
+     "line": 39
+    },
+    {
+     "id": "KF-NEV-09",
+     "file": "known_findings/never_called.py",
+     "line": 44
+    },
+    {
+     "id": "KF-NEV-10",
+     "file": "known_findings/never_called.py",
+     "line": 49
+    },
+    {
+     "id": "KF-NEV-11",
+     "file": "known_findings/never_called.py",
+     "line": 54
+    },
+    {
+     "id": "KF-NEV-12",
+     "file": "known_findings/never_called.py",
+     "line": 59
+    },
+    {
+     "id": "KF-NEV-13",
+     "file": "known_findings/never_called.py",
+     "line": 64
+    },
+    {
+     "id": "KF-NEV-14",
+     "file": "known_findings/never_called.py",
+     "line": 69
+    },
+    {
+     "id": "KF-NEV-15",
+     "file": "known_findings/never_called.py",
+     "line": 74
+    }
+   ]
+  },
+  {
+   "code": "UNR",
+   "name": "Statements after a return",
+   "planted": 15,
+   "metrics": [
+    "Unreachable Logic Identification",
+    "Ghost Code Discovery"
+   ],
+   "issues": [
+    {
+     "id": "KF-UNR-01",
+     "file": "known_findings/unreachable.py",
+     "line": 7
+    },
+    {
+     "id": "KF-UNR-02",
+     "file": "known_findings/unreachable.py",
+     "line": 13
+    },
+    {
+     "id": "KF-UNR-03",
+     "file": "known_findings/unreachable.py",
+     "line": 19
+    },
+    {
+     "id": "KF-UNR-04",
+     "file": "known_findings/unreachable.py",
+     "line": 25
+    },
+    {
+     "id": "KF-UNR-05",
+     "file": "known_findings/unreachable.py",
+     "line": 31
+    },
+    {
+     "id": "KF-UNR-06",
+     "file": "known_findings/unreachable.py",
+     "line": 37
+    },
+    {
+     "id": "KF-UNR-07",
+     "file": "known_findings/unreachable.py",
+     "line": 43
+    },
+    {
+     "id": "KF-UNR-08",
+     "file": "known_findings/unreachable.py",
+     "line": 49
+    },
+    {
+     "id": "KF-UNR-09",
+     "file": "known_findings/unreachable.py",
+     "line": 55
+    },
+    {
+     "id": "KF-UNR-10",
+     "file": "known_findings/unreachable.py",
+     "line": 61
+    },
+    {
+     "id": "KF-UNR-11",
+     "file": "known_findings/unreachable.py",
+     "line": 67
+    },
+    {
+     "id": "KF-UNR-12",
+     "file": "known_findings/unreachable.py",
+     "line": 73
+    },
+    {
+     "id": "KF-UNR-13",
+     "file": "known_findings/unreachable.py",
+     "line": 79
+    },
+    {
+     "id": "KF-UNR-14",
+     "file": "known_findings/unreachable.py",
+     "line": 85
+    },
+    {
+     "id": "KF-UNR-15",
+     "file": "known_findings/unreachable.py",
+     "line": 91
+    }
+   ]
+  },
+  {
+   "code": "TST",
+   "name": "Tests that check nothing",
+   "planted": 15,
+   "metrics": [
+    "Surface-Level Correctness"
+   ],
+   "issues": [
+    {
+     "id": "KF-TST-01",
+     "file": "tests/test_no_assertions.py",
+     "line": 6
+    },
+    {
+     "id": "KF-TST-02",
+     "file": "tests/test_no_assertions.py",
+     "line": 10
+    },
+    {
+     "id": "KF-TST-03",
+     "file": "tests/test_no_assertions.py",
+     "line": 14
+    },
+    {
+     "id": "KF-TST-04",
+     "file": "tests/test_no_assertions.py",
+     "line": 18
+    },
+    {
+     "id": "KF-TST-05",
+     "file": "tests/test_no_assertions.py",
+     "line": 22
+    },
+    {
+     "id": "KF-TST-06",
+     "file": "tests/test_no_assertions.py",
+     "line": 26
+    },
+    {
+     "id": "KF-TST-07",
+     "file": "tests/test_no_assertions.py",
+     "line": 30
+    },
+    {
+     "id": "KF-TST-08",
+     "file": "tests/test_no_assertions.py",
+     "line": 34
+    },
+    {
+     "id": "KF-TST-09",
+     "file": "tests/test_no_assertions.py",
+     "line": 38
+    },
+    {
+     "id": "KF-TST-10",
+     "file": "tests/test_no_assertions.py",
+     "line": 42
+    },
+    {
+     "id": "KF-TST-11",
+     "file": "tests/test_no_assertions.py",
+     "line": 46
+    },
+    {
+     "id": "KF-TST-12",
+     "file": "tests/test_no_assertions.py",
+     "line": 50
+    },
+    {
+     "id": "KF-TST-13",
+     "file": "tests/test_no_assertions.py",
+     "line": 54
+    },
+    {
+     "id": "KF-TST-14",
+     "file": "tests/test_no_assertions.py",
+     "line": 58
+    },
+    {
+     "id": "KF-TST-15",
+     "file": "tests/test_no_assertions.py",
+     "line": 62
+    }
+   ]
+  },
+  {
+   "code": "BND",
+   "name": "Limits tested on one side only (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Boundary Failure Identification"
+   ],
+   "issues": [
+    {
+     "id": "KF-BND-01",
+     "file": "known_findings/boundary_checks.py",
+     "line": 6
+    },
+    {
+     "id": "KF-BND-02",
+     "file": "known_findings/boundary_checks.py",
+     "line": 13
+    },
+    {
+     "id": "KF-BND-03",
+     "file": "known_findings/boundary_checks.py",
+     "line": 20
+    },
+    {
+     "id": "KF-BND-04",
+     "file": "known_findings/boundary_checks.py",
+     "line": 27
+    },
+    {
+     "id": "KF-BND-05",
+     "file": "known_findings/boundary_checks.py",
+     "line": 34
+    },
+    {
+     "id": "KF-BND-06",
+     "file": "known_findings/boundary_checks.py",
+     "line": 41
+    },
+    {
+     "id": "KF-BND-07",
+     "file": "known_findings/boundary_checks.py",
+     "line": 48
+    },
+    {
+     "id": "KF-BND-08",
+     "file": "known_findings/boundary_checks.py",
+     "line": 55
+    },
+    {
+     "id": "KF-BND-09",
+     "file": "known_findings/boundary_checks.py",
+     "line": 62
+    },
+    {
+     "id": "KF-BND-10",
+     "file": "known_findings/boundary_checks.py",
+     "line": 69
+    },
+    {
+     "id": "KF-BND-11",
+     "file": "known_findings/boundary_checks.py",
+     "line": 76
+    },
+    {
+     "id": "KF-BND-12",
+     "file": "known_findings/boundary_checks.py",
+     "line": 83
+    },
+    {
+     "id": "KF-BND-13",
+     "file": "known_findings/boundary_checks.py",
+     "line": 90
+    },
+    {
+     "id": "KF-BND-14",
+     "file": "known_findings/boundary_checks.py",
+     "line": 97
+    },
+    {
+     "id": "KF-BND-15",
+     "file": "known_findings/boundary_checks.py",
+     "line": 104
+    }
+   ]
+  },
+  {
+   "code": "PTH",
+   "name": "Independent paths that no test runs",
+   "planted": 15,
+   "metrics": [
+    "Path Coverage %",
+    "Full Logic Validation",
+    "Gap Identification",
+    "Automated Quality Enforcement"
+   ],
+   "issues": [
+    {
+     "id": "KF-PTH-01",
+     "file": "known_findings/independent_paths.py",
+     "line": 4
+    },
+    {
+     "id": "KF-PTH-02",
+     "file": "known_findings/independent_paths.py",
+     "line": 14
+    },
+    {
+     "id": "KF-PTH-03",
+     "file": "known_findings/independent_paths.py",
+     "line": 24
+    },
+    {
+     "id": "KF-PTH-04",
+     "file": "known_findings/independent_paths.py",
+     "line": 34
+    },
+    {
+     "id": "KF-PTH-05",
+     "file": "known_findings/independent_paths.py",
+     "line": 44
+    },
+    {
+     "id": "KF-PTH-06",
+     "file": "known_findings/independent_paths.py",
+     "line": 54
+    },
+    {
+     "id": "KF-PTH-07",
+     "file": "known_findings/independent_paths.py",
+     "line": 64
+    },
+    {
+     "id": "KF-PTH-08",
+     "file": "known_findings/independent_paths.py",
+     "line": 74
+    },
+    {
+     "id": "KF-PTH-09",
+     "file": "known_findings/independent_paths.py",
+     "line": 84
+    },
+    {
+     "id": "KF-PTH-10",
+     "file": "known_findings/independent_paths.py",
+     "line": 94
+    },
+    {
+     "id": "KF-PTH-11",
+     "file": "known_findings/independent_paths.py",
+     "line": 104
+    },
+    {
+     "id": "KF-PTH-12",
+     "file": "known_findings/independent_paths.py",
+     "line": 114
+    },
+    {
+     "id": "KF-PTH-13",
+     "file": "known_findings/independent_paths.py",
+     "line": 124
+    },
+    {
+     "id": "KF-PTH-14",
+     "file": "known_findings/independent_paths.py",
+     "line": 134
+    },
+    {
+     "id": "KF-PTH-15",
+     "file": "known_findings/independent_paths.py",
+     "line": 144
+    }
+   ]
+  },
+  {
+   "code": "DEP",
+   "name": "Ways out of a third-level decision that no test takes",
+   "planted": 15,
+   "metrics": [
+    "Deep Logic Probing"
+   ],
+   "issues": [
+    {
+     "id": "KF-DEP-01",
+     "file": "known_findings/deep_paths.py",
+     "line": 8
+    },
+    {
+     "id": "KF-DEP-02",
+     "file": "known_findings/deep_paths.py",
+     "line": 18
+    },
+    {
+     "id": "KF-DEP-03",
+     "file": "known_findings/deep_paths.py",
+     "line": 28
+    },
+    {
+     "id": "KF-DEP-04",
+     "file": "known_findings/deep_paths.py",
+     "line": 38
+    },
+    {
+     "id": "KF-DEP-05",
+     "file": "known_findings/deep_paths.py",
+     "line": 48
+    },
+    {
+     "id": "KF-DEP-06",
+     "file": "known_findings/deep_paths.py",
+     "line": 58
+    },
+    {
+     "id": "KF-DEP-07",
+     "file": "known_findings/deep_paths.py",
+     "line": 68
+    },
+    {
+     "id": "KF-DEP-08",
+     "file": "known_findings/deep_paths.py",
+     "line": 78
+    },
+    {
+     "id": "KF-DEP-09",
+     "file": "known_findings/deep_paths.py",
+     "line": 88
+    },
+    {
+     "id": "KF-DEP-10",
+     "file": "known_findings/deep_paths.py",
+     "line": 98
+    },
+    {
+     "id": "KF-DEP-11",
+     "file": "known_findings/deep_paths.py",
+     "line": 108
+    },
+    {
+     "id": "KF-DEP-12",
+     "file": "known_findings/deep_paths.py",
+     "line": 118
+    },
+    {
+     "id": "KF-DEP-13",
+     "file": "known_findings/deep_paths.py",
+     "line": 128
+    },
+    {
+     "id": "KF-DEP-14",
+     "file": "known_findings/deep_paths.py",
+     "line": 138
+    },
+    {
+     "id": "KF-DEP-15",
+     "file": "known_findings/deep_paths.py",
+     "line": 148
+    }
+   ]
+  },
+  {
+   "code": "LOP",
+   "name": "Loops never tested with no item or one item",
+   "planted": 15,
+   "metrics": [
+    "Iterative Route Analysis"
+   ],
+   "issues": [
+    {
+     "id": "KF-LOP-01",
+     "file": "known_findings/loop_passes.py",
+     "line": 7
+    },
+    {
+     "id": "KF-LOP-02",
+     "file": "known_findings/loop_passes.py",
+     "line": 15
+    },
+    {
+     "id": "KF-LOP-03",
+     "file": "known_findings/loop_passes.py",
+     "line": 23
+    },
+    {
+     "id": "KF-LOP-04",
+     "file": "known_findings/loop_passes.py",
+     "line": 31
+    },
+    {
+     "id": "KF-LOP-05",
+     "file": "known_findings/loop_passes.py",
+     "line": 39
+    },
+    {
+     "id": "KF-LOP-06",
+     "file": "known_findings/loop_passes.py",
+     "line": 47
+    },
+    {
+     "id": "KF-LOP-07",
+     "file": "known_findings/loop_passes.py",
+     "line": 55
+    },
+    {
+     "id": "KF-LOP-08",
+     "file": "known_findings/loop_passes.py",
+     "line": 63
+    },
+    {
+     "id": "KF-LOP-09",
+     "file": "known_findings/loop_passes.py",
+     "line": 71
+    },
+    {
+     "id": "KF-LOP-10",
+     "file": "known_findings/loop_passes.py",
+     "line": 79
+    },
+    {
+     "id": "KF-LOP-11",
+     "file": "known_findings/loop_passes.py",
+     "line": 87
+    },
+    {
+     "id": "KF-LOP-12",
+     "file": "known_findings/loop_passes.py",
+     "line": 95
+    },
+    {
+     "id": "KF-LOP-13",
+     "file": "known_findings/loop_passes.py",
+     "line": 103
+    },
+    {
+     "id": "KF-LOP-14",
+     "file": "known_findings/loop_passes.py",
+     "line": 111
+    },
+    {
+     "id": "KF-LOP-15",
+     "file": "known_findings/loop_passes.py",
+     "line": 119
+    }
+   ]
+  },
+  {
+   "code": "HND",
+   "name": "Error handlers that no test enters (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Error Flow Verification"
+   ],
+   "issues": [
+    {
+     "id": "KF-HND-01",
+     "file": "known_findings/error_handlers.py",
+     "line": 8
+    },
+    {
+     "id": "KF-HND-02",
+     "file": "known_findings/error_handlers.py",
+     "line": 16
+    },
+    {
+     "id": "KF-HND-03",
+     "file": "known_findings/error_handlers.py",
+     "line": 24
+    },
+    {
+     "id": "KF-HND-04",
+     "file": "known_findings/error_handlers.py",
+     "line": 32
+    },
+    {
+     "id": "KF-HND-05",
+     "file": "known_findings/error_handlers.py",
+     "line": 40
+    },
+    {
+     "id": "KF-HND-06",
+     "file": "known_findings/error_handlers.py",
+     "line": 48
+    },
+    {
+     "id": "KF-HND-07",
+     "file": "known_findings/error_handlers.py",
+     "line": 56
+    },
+    {
+     "id": "KF-HND-08",
+     "file": "known_findings/error_handlers.py",
+     "line": 64
+    },
+    {
+     "id": "KF-HND-09",
+     "file": "known_findings/error_handlers.py",
+     "line": 72
+    },
+    {
+     "id": "KF-HND-10",
+     "file": "known_findings/error_handlers.py",
+     "line": 80
+    },
+    {
+     "id": "KF-HND-11",
+     "file": "known_findings/error_handlers.py",
+     "line": 88
+    },
+    {
+     "id": "KF-HND-12",
+     "file": "known_findings/error_handlers.py",
+     "line": 96
+    },
+    {
+     "id": "KF-HND-13",
+     "file": "known_findings/error_handlers.py",
+     "line": 104
+    },
+    {
+     "id": "KF-HND-14",
+     "file": "known_findings/error_handlers.py",
+     "line": 112
+    },
+    {
+     "id": "KF-HND-15",
+     "file": "known_findings/error_handlers.py",
+     "line": 120
+    }
+   ]
+  },
+  {
+   "code": "CAL",
+   "name": "Calls between functions that no test runs",
+   "planted": 15,
+   "metrics": [
+    "Cross-Component Mapping"
+   ],
+   "issues": [
+    {
+     "id": "KF-CAL-01",
+     "file": "known_findings/call_routes.py",
+     "line": 9
+    },
+    {
+     "id": "KF-CAL-02",
+     "file": "known_findings/call_routes.py",
+     "line": 16
+    },
+    {
+     "id": "KF-CAL-03",
+     "file": "known_findings/call_routes.py",
+     "line": 23
+    },
+    {
+     "id": "KF-CAL-04",
+     "file": "known_findings/call_routes.py",
+     "line": 30
+    },
+    {
+     "id": "KF-CAL-05",
+     "file": "known_findings/call_routes.py",
+     "line": 37
+    },
+    {
+     "id": "KF-CAL-06",
+     "file": "known_findings/call_routes.py",
+     "line": 44
+    },
+    {
+     "id": "KF-CAL-07",
+     "file": "known_findings/call_routes.py",
+     "line": 51
+    },
+    {
+     "id": "KF-CAL-08",
+     "file": "known_findings/call_routes.py",
+     "line": 58
+    },
+    {
+     "id": "KF-CAL-09",
+     "file": "known_findings/call_routes.py",
+     "line": 65
+    },
+    {
+     "id": "KF-CAL-10",
+     "file": "known_findings/call_routes.py",
+     "line": 72
+    },
+    {
+     "id": "KF-CAL-11",
+     "file": "known_findings/call_routes.py",
+     "line": 79
+    },
+    {
+     "id": "KF-CAL-12",
+     "file": "known_findings/call_routes.py",
+     "line": 86
+    },
+    {
+     "id": "KF-CAL-13",
+     "file": "known_findings/call_routes.py",
+     "line": 93
+    },
+    {
+     "id": "KF-CAL-14",
+     "file": "known_findings/call_routes.py",
+     "line": 100
+    },
+    {
+     "id": "KF-CAL-15",
+     "file": "known_findings/call_routes.py",
+     "line": 107
+    }
+   ]
+  },
+  {
+   "code": "CON",
+   "name": "Conditions whose own effect no test shows",
+   "planted": 15,
+   "metrics": [
+    "Total Logical Combinatorial Coverage"
+   ],
+   "issues": [
+    {
+     "id": "KF-CON-01",
+     "file": "known_findings/combined_conditions.py",
+     "line": 6
+    },
+    {
+     "id": "KF-CON-02",
+     "file": "known_findings/combined_conditions.py",
+     "line": 13
+    },
+    {
+     "id": "KF-CON-03",
+     "file": "known_findings/combined_conditions.py",
+     "line": 20
+    },
+    {
+     "id": "KF-CON-04",
+     "file": "known_findings/combined_conditions.py",
+     "line": 27
+    },
+    {
+     "id": "KF-CON-05",
+     "file": "known_findings/combined_conditions.py",
+     "line": 34
+    },
+    {
+     "id": "KF-CON-06",
+     "file": "known_findings/combined_conditions.py",
+     "line": 41
+    },
+    {
+     "id": "KF-CON-07",
+     "file": "known_findings/combined_conditions.py",
+     "line": 48
+    },
+    {
+     "id": "KF-CON-08",
+     "file": "known_findings/combined_conditions.py",
+     "line": 55
+    },
+    {
+     "id": "KF-CON-09",
+     "file": "known_findings/combined_conditions.py",
+     "line": 62
+    },
+    {
+     "id": "KF-CON-10",
+     "file": "known_findings/combined_conditions.py",
+     "line": 69
+    },
+    {
+     "id": "KF-CON-11",
+     "file": "known_findings/combined_conditions.py",
+     "line": 76
+    },
+    {
+     "id": "KF-CON-12",
+     "file": "known_findings/combined_conditions.py",
+     "line": 83
+    },
+    {
+     "id": "KF-CON-13",
+     "file": "known_findings/combined_conditions.py",
+     "line": 90
+    },
+    {
+     "id": "KF-CON-14",
+     "file": "known_findings/combined_conditions.py",
+     "line": 97
+    },
+    {
+     "id": "KF-CON-15",
+     "file": "known_findings/combined_conditions.py",
+     "line": 104
+    }
+   ]
+  },
+  {
+   "code": "MUT",
+   "name": "Limits whose exact value no test checks (of 30)",
+   "planted": 15,
+   "metrics": [
+    "Logic Error Sensitivity",
+    "Boundary Mutant Analysis",
+    "Weak Spot Localization",
+    "Test Rigor Assessment",
+    "Discovery Power Assessment",
+    "Change Resilience Testing",
+    "Ripple Effect Mapping"
+   ],
+   "issues": [
+    {
+     "id": "KF-MUT-01",
+     "file": "known_findings/mutation/limits.py",
+     "line": 6
+    },
+    {
+     "id": "KF-MUT-02",
+     "file": "known_findings/mutation/limits.py",
+     "line": 11
+    },
+    {
+     "id": "KF-MUT-03",
+     "file": "known_findings/mutation/limits.py",
+     "line": 16
+    },
+    {
+     "id": "KF-MUT-04",
+     "file": "known_findings/mutation/limits.py",
+     "line": 21
+    },
+    {
+     "id": "KF-MUT-05",
+     "file": "known_findings/mutation/limits.py",
+     "line": 26
+    },
+    {
+     "id": "KF-MUT-06",
+     "file": "known_findings/mutation/limits.py",
+     "line": 31
+    },
+    {
+     "id": "KF-MUT-07",
+     "file": "known_findings/mutation/limits.py",
+     "line": 36
+    },
+    {
+     "id": "KF-MUT-08",
+     "file": "known_findings/mutation/limits.py",
+     "line": 41
+    },
+    {
+     "id": "KF-MUT-09",
+     "file": "known_findings/mutation/limits.py",
+     "line": 46
+    },
+    {
+     "id": "KF-MUT-10",
+     "file": "known_findings/mutation/limits.py",
+     "line": 51
+    },
+    {
+     "id": "KF-MUT-11",
+     "file": "known_findings/mutation/limits.py",
+     "line": 56
+    },
+    {
+     "id": "KF-MUT-12",
+     "file": "known_findings/mutation/limits.py",
+     "line": 61
+    },
+    {
+     "id": "KF-MUT-13",
+     "file": "known_findings/mutation/limits.py",
+     "line": 66
+    },
+    {
+     "id": "KF-MUT-14",
+     "file": "known_findings/mutation/limits.py",
+     "line": 71
+    },
+    {
+     "id": "KF-MUT-15",
+     "file": "known_findings/mutation/limits.py",
+     "line": 76
+    }
+   ]
+  },
+  {
+   "code": "NUL",
+   "name": "Empty start values whose use no test reaches",
+   "planted": 15,
+   "metrics": [
+    "Null and Boundary Flow Analysis"
+   ],
+   "issues": [
+    {
+     "id": "KF-NUL-01",
+     "file": "known_findings/empty_values.py",
+     "line": 6
+    },
+    {
+     "id": "KF-NUL-02",
+     "file": "known_findings/empty_values.py",
+     "line": 14
+    },
+    {
+     "id": "KF-NUL-03",
+     "file": "known_findings/empty_values.py",
+     "line": 22
+    },
+    {
+     "id": "KF-NUL-04",
+     "file": "known_findings/empty_values.py",
+     "line": 30
+    },
+    {
+     "id": "KF-NUL-05",
+     "file": "known_findings/empty_values.py",
+     "line": 38
+    },
+    {
+     "id": "KF-NUL-06",
+     "file": "known_findings/empty_values.py",
+     "line": 46
+    },
+    {
+     "id": "KF-NUL-07",
+     "file": "known_findings/empty_values.py",
+     "line": 54
+    },
+    {
+     "id": "KF-NUL-08",
+     "file": "known_findings/empty_values.py",
+     "line": 62
+    },
+    {
+     "id": "KF-NUL-09",
+     "file": "known_findings/empty_values.py",
+     "line": 70
+    },
+    {
+     "id": "KF-NUL-10",
+     "file": "known_findings/empty_values.py",
+     "line": 78
+    },
+    {
+     "id": "KF-NUL-11",
+     "file": "known_findings/empty_values.py",
+     "line": 86
+    },
+    {
+     "id": "KF-NUL-12",
+     "file": "known_findings/empty_values.py",
+     "line": 94
+    },
+    {
+     "id": "KF-NUL-13",
+     "file": "known_findings/empty_values.py",
+     "line": 102
+    },
+    {
+     "id": "KF-NUL-14",
+     "file": "known_findings/empty_values.py",
+     "line": 110
+    },
+    {
+     "id": "KF-NUL-15",
+     "file": "known_findings/empty_values.py",
+     "line": 118
+    }
+   ]
+  },
+  {
+   "code": "MUL",
+   "name": "Uses with two possible sources, one untested",
+   "planted": 15,
+   "metrics": [
+    "Ambiguity Resolution",
+    "All-Uses Coverage %",
+    "Comprehensive Data Proofing",
+    "Data Flow Gap Analysis"
+   ],
+   "issues": [
+    {
+     "id": "KF-MUL-01",
+     "file": "known_findings/several_sources.py",
+     "line": 9
+    },
+    {
+     "id": "KF-MUL-02",
+     "file": "known_findings/several_sources.py",
+     "line": 18
+    },
+    {
+     "id": "KF-MUL-03",
+     "file": "known_findings/several_sources.py",
+     "line": 27
+    },
+    {
+     "id": "KF-MUL-04",
+     "file": "known_findings/several_sources.py",
+     "line": 36
+    },
+    {
+     "id": "KF-MUL-05",
+     "file": "known_findings/several_sources.py",
+     "line": 45
+    },
+    {
+     "id": "KF-MUL-06",
+     "file": "known_findings/several_sources.py",
+     "line": 54
+    },
+    {
+     "id": "KF-MUL-07",
+     "file": "known_findings/several_sources.py",
+     "line": 63
+    },
+    {
+     "id": "KF-MUL-08",
+     "file": "known_findings/several_sources.py",
+     "line": 72
+    },
+    {
+     "id": "KF-MUL-09",
+     "file": "known_findings/several_sources.py",
+     "line": 81
+    },
+    {
+     "id": "KF-MUL-10",
+     "file": "known_findings/several_sources.py",
+     "line": 90
+    },
+    {
+     "id": "KF-MUL-11",
+     "file": "known_findings/several_sources.py",
+     "line": 99
+    },
+    {
+     "id": "KF-MUL-12",
+     "file": "known_findings/several_sources.py",
+     "line": 108
+    },
+    {
+     "id": "KF-MUL-13",
+     "file": "known_findings/several_sources.py",
+     "line": 117
+    },
+    {
+     "id": "KF-MUL-14",
+     "file": "known_findings/several_sources.py",
+     "line": 126
+    },
+    {
+     "id": "KF-MUL-15",
+     "file": "known_findings/several_sources.py",
+     "line": 135
+    }
+   ]
+  },
+  {
+   "code": "DEC",
+   "name": "Values that decide a branch, one way out untested",
+   "planted": 15,
+   "metrics": [
+    "Logic Influence Assessment"
+   ],
+   "issues": [
+    {
+     "id": "KF-DEC-01",
+     "file": "known_findings/value_decisions.py",
+     "line": 7
+    },
+    {
+     "id": "KF-DEC-02",
+     "file": "known_findings/value_decisions.py",
+     "line": 15
+    },
+    {
+     "id": "KF-DEC-03",
+     "file": "known_findings/value_decisions.py",
+     "line": 23
+    },
+    {
+     "id": "KF-DEC-04",
+     "file": "known_findings/value_decisions.py",
+     "line": 31
+    },
+    {
+     "id": "KF-DEC-05",
+     "file": "known_findings/value_decisions.py",
+     "line": 39
+    },
+    {
+     "id": "KF-DEC-06",
+     "file": "known_findings/value_decisions.py",
+     "line": 47
+    },
+    {
+     "id": "KF-DEC-07",
+     "file": "known_findings/value_decisions.py",
+     "line": 55
+    },
+    {
+     "id": "KF-DEC-08",
+     "file": "known_findings/value_decisions.py",
+     "line": 63
+    },
+    {
+     "id": "KF-DEC-09",
+     "file": "known_findings/value_decisions.py",
+     "line": 71
+    },
+    {
+     "id": "KF-DEC-10",
+     "file": "known_findings/value_decisions.py",
+     "line": 79
+    },
+    {
+     "id": "KF-DEC-11",
+     "file": "known_findings/value_decisions.py",
+     "line": 87
+    },
+    {
+     "id": "KF-DEC-12",
+     "file": "known_findings/value_decisions.py",
+     "line": 95
+    },
+    {
+     "id": "KF-DEC-13",
+     "file": "known_findings/value_decisions.py",
+     "line": 103
+    },
+    {
+     "id": "KF-DEC-14",
+     "file": "known_findings/value_decisions.py",
+     "line": 111
+    },
+    {
+     "id": "KF-DEC-15",
+     "file": "known_findings/value_decisions.py",
+     "line": 119
+    }
+   ]
+  },
+  {
+   "code": "DUP",
+   "name": "Values with two routes to their use, one untested",
+   "planted": 15,
+   "metrics": [
+    "DU-Path Validation"
+   ],
+   "issues": [
+    {
+     "id": "KF-DUP-01",
+     "file": "known_findings/value_routes.py",
+     "line": 6
+    },
+    {
+     "id": "KF-DUP-02",
+     "file": "known_findings/value_routes.py",
+     "line": 14
+    },
+    {
+     "id": "KF-DUP-03",
+     "file": "known_findings/value_routes.py",
+     "line": 22
+    },
+    {
+     "id": "KF-DUP-04",
+     "file": "known_findings/value_routes.py",
+     "line": 30
+    },
+    {
+     "id": "KF-DUP-05",
+     "file": "known_findings/value_routes.py",
+     "line": 38
+    },
+    {
+     "id": "KF-DUP-06",
+     "file": "known_findings/value_routes.py",
+     "line": 46
+    },
+    {
+     "id": "KF-DUP-07",
+     "file": "known_findings/value_routes.py",
+     "line": 54
+    },
+    {
+     "id": "KF-DUP-08",
+     "file": "known_findings/value_routes.py",
+     "line": 62
+    },
+    {
+     "id": "KF-DUP-09",
+     "file": "known_findings/value_routes.py",
+     "line": 70
+    },
+    {
+     "id": "KF-DUP-10",
+     "file": "known_findings/value_routes.py",
+     "line": 78
+    },
+    {
+     "id": "KF-DUP-11",
+     "file": "known_findings/value_routes.py",
+     "line": 86
+    },
+    {
+     "id": "KF-DUP-12",
+     "file": "known_findings/value_routes.py",
+     "line": 94
+    },
+    {
+     "id": "KF-DUP-13",
+     "file": "known_findings/value_routes.py",
+     "line": 102
+    },
+    {
+     "id": "KF-DUP-14",
+     "file": "known_findings/value_routes.py",
+     "line": 110
+    },
+    {
+     "id": "KF-DUP-15",
+     "file": "known_findings/value_routes.py",
+     "line": 118
+    }
+   ]
+  },
+  {
+   "code": "SHR",
+   "name": "Module values whose use in a function no test reaches",
+   "planted": 15,
+   "metrics": [
+    "Inter-procedural Tracking"
+   ],
+   "issues": [
+    {
+     "id": "KF-SHR-01",
+     "file": "known_findings/shared_values.py",
+     "line": 23
+    },
+    {
+     "id": "KF-SHR-02",
+     "file": "known_findings/shared_values.py",
+     "line": 30
+    },
+    {
+     "id": "KF-SHR-03",
+     "file": "known_findings/shared_values.py",
+     "line": 37
+    },
+    {
+     "id": "KF-SHR-04",
+     "file": "known_findings/shared_values.py",
+     "line": 44
+    },
+    {
+     "id": "KF-SHR-05",
+     "file": "known_findings/shared_values.py",
+     "line": 51
+    },
+    {
+     "id": "KF-SHR-06",
+     "file": "known_findings/shared_values.py",
+     "line": 58
+    },
+    {
+     "id": "KF-SHR-07",
+     "file": "known_findings/shared_values.py",
+     "line": 65
+    },
+    {
+     "id": "KF-SHR-08",
+     "file": "known_findings/shared_values.py",
+     "line": 72
+    },
+    {
+     "id": "KF-SHR-09",
+     "file": "known_findings/shared_values.py",
+     "line": 79
+    },
+    {
+     "id": "KF-SHR-10",
+     "file": "known_findings/shared_values.py",
+     "line": 86
+    },
+    {
+     "id": "KF-SHR-11",
+     "file": "known_findings/shared_values.py",
+     "line": 93
+    },
+    {
+     "id": "KF-SHR-12",
+     "file": "known_findings/shared_values.py",
+     "line": 100
+    },
+    {
+     "id": "KF-SHR-13",
+     "file": "known_findings/shared_values.py",
+     "line": 107
+    },
+    {
+     "id": "KF-SHR-14",
+     "file": "known_findings/shared_values.py",
+     "line": 114
+    },
+    {
+     "id": "KF-SHR-15",
+     "file": "known_findings/shared_values.py",
+     "line": 121
+    }
+   ]
+  },
+  {
+   "code": "COR",
+   "name": "Values changed in place before they are used",
+   "planted": 15,
+   "metrics": [
+    "Path Correlation Mapping"
+   ],
+   "issues": [
+    {
+     "id": "KF-COR-01",
+     "file": "known_findings/running_totals.py",
+     "line": 8
+    },
+    {
+     "id": "KF-COR-02",
+     "file": "known_findings/running_totals.py",
+     "line": 15
+    },
+    {
+     "id": "KF-COR-03",
+     "file": "known_findings/running_totals.py",
+     "line": 22
+    },
+    {
+     "id": "KF-COR-04",
+     "file": "known_findings/running_totals.py",
+     "line": 29
+    },
+    {
+     "id": "KF-COR-05",
+     "file": "known_findings/running_totals.py",
+     "line": 36
+    },
+    {
+     "id": "KF-COR-06",
+     "file": "known_findings/running_totals.py",
+     "line": 43
+    },
+    {
+     "id": "KF-COR-07",
+     "file": "known_findings/running_totals.py",
+     "line": 50
+    },
+    {
+     "id": "KF-COR-08",
+     "file": "known_findings/running_totals.py",
+     "line": 57
+    },
+    {
+     "id": "KF-COR-09",
+     "file": "known_findings/running_totals.py",
+     "line": 64
+    },
+    {
+     "id": "KF-COR-10",
+     "file": "known_findings/running_totals.py",
+     "line": 71
+    },
+    {
+     "id": "KF-COR-11",
+     "file": "known_findings/running_totals.py",
+     "line": 78
+    },
+    {
+     "id": "KF-COR-12",
+     "file": "known_findings/running_totals.py",
+     "line": 85
+    },
+    {
+     "id": "KF-COR-13",
+     "file": "known_findings/running_totals.py",
+     "line": 92
+    },
+    {
+     "id": "KF-COR-14",
+     "file": "known_findings/running_totals.py",
+     "line": 99
+    },
+    {
+     "id": "KF-COR-15",
+     "file": "known_findings/running_totals.py",
+     "line": 106
+    }
+   ]
+  },
+  {
+   "code": "INT",
+   "name": "Values read in an error handler",
+   "planted": 15,
+   "metrics": [
+    "Data Integrity Audit"
+   ],
+   "issues": [
+    {
+     "id": "KF-INT-01",
+     "file": "known_findings/error_handlers.py",
+     "line": 130
+    },
+    {
+     "id": "KF-INT-02",
+     "file": "known_findings/error_handlers.py",
+     "line": 139
+    },
+    {
+     "id": "KF-INT-03",
+     "file": "known_findings/error_handlers.py",
+     "line": 148
+    },
+    {
+     "id": "KF-INT-04",
+     "file": "known_findings/error_handlers.py",
+     "line": 157
+    },
+    {
+     "id": "KF-INT-05",
+     "file": "known_findings/error_handlers.py",
+     "line": 166
+    },
+    {
+     "id": "KF-INT-06",
+     "file": "known_findings/error_handlers.py",
+     "line": 175
+    },
+    {
+     "id": "KF-INT-07",
+     "file": "known_findings/error_handlers.py",
+     "line": 184
+    },
+    {
+     "id": "KF-INT-08",
+     "file": "known_findings/error_handlers.py",
+     "line": 193
+    },
+    {
+     "id": "KF-INT-09",
+     "file": "known_findings/error_handlers.py",
+     "line": 202
+    },
+    {
+     "id": "KF-INT-10",
+     "file": "known_findings/error_handlers.py",
+     "line": 211
+    },
+    {
+     "id": "KF-INT-11",
+     "file": "known_findings/error_handlers.py",
+     "line": 220
+    },
+    {
+     "id": "KF-INT-12",
+     "file": "known_findings/error_handlers.py",
+     "line": 229
+    },
+    {
+     "id": "KF-INT-13",
+     "file": "known_findings/error_handlers.py",
+     "line": 238
+    },
+    {
+     "id": "KF-INT-14",
+     "file": "known_findings/error_handlers.py",
+     "line": 247
+    },
+    {
+     "id": "KF-INT-15",
+     "file": "known_findings/error_handlers.py",
+     "line": 256
+    }
+   ]
+  },
+  {
+   "code": "NST",
+   "name": "Loops nested three levels deep",
+   "planted": 15,
+   "metrics": [
+    "Nested Loop Depth Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-NST-01",
+     "file": "known_findings/nested_loops.py",
+     "line": 7
+    },
+    {
+     "id": "KF-NST-02",
+     "file": "known_findings/nested_loops.py",
+     "line": 17
+    },
+    {
+     "id": "KF-NST-03",
+     "file": "known_findings/nested_loops.py",
+     "line": 27
+    },
+    {
+     "id": "KF-NST-04",
+     "file": "known_findings/nested_loops.py",
+     "line": 37
+    },
+    {
+     "id": "KF-NST-05",
+     "file": "known_findings/nested_loops.py",
+     "line": 47
+    },
+    {
+     "id": "KF-NST-06",
+     "file": "known_findings/nested_loops.py",
+     "line": 57
+    },
+    {
+     "id": "KF-NST-07",
+     "file": "known_findings/nested_loops.py",
+     "line": 67
+    },
+    {
+     "id": "KF-NST-08",
+     "file": "known_findings/nested_loops.py",
+     "line": 77
+    },
+    {
+     "id": "KF-NST-09",
+     "file": "known_findings/nested_loops.py",
+     "line": 87
+    },
+    {
+     "id": "KF-NST-10",
+     "file": "known_findings/nested_loops.py",
+     "line": 97
+    },
+    {
+     "id": "KF-NST-11",
+     "file": "known_findings/nested_loops.py",
+     "line": 107
+    },
+    {
+     "id": "KF-NST-12",
+     "file": "known_findings/nested_loops.py",
+     "line": 117
+    },
+    {
+     "id": "KF-NST-13",
+     "file": "known_findings/nested_loops.py",
+     "line": 127
+    },
+    {
+     "id": "KF-NST-14",
+     "file": "known_findings/nested_loops.py",
+     "line": 137
+    },
+    {
+     "id": "KF-NST-15",
+     "file": "known_findings/nested_loops.py",
+     "line": 147
+    }
+   ]
+  },
+  {
+   "code": "QRY",
+   "name": "Database queries that run once per item",
+   "planted": 15,
+   "metrics": [
+    "N+1 Query Anti-Pattern Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-QRY-01",
+     "file": "known_findings/repeated_queries.py",
+     "line": 8
+    },
+    {
+     "id": "KF-QRY-02",
+     "file": "known_findings/repeated_queries.py",
+     "line": 16
+    },
+    {
+     "id": "KF-QRY-03",
+     "file": "known_findings/repeated_queries.py",
+     "line": 24
+    },
+    {
+     "id": "KF-QRY-04",
+     "file": "known_findings/repeated_queries.py",
+     "line": 32
+    },
+    {
+     "id": "KF-QRY-05",
+     "file": "known_findings/repeated_queries.py",
+     "line": 40
+    },
+    {
+     "id": "KF-QRY-06",
+     "file": "known_findings/repeated_queries.py",
+     "line": 48
+    },
+    {
+     "id": "KF-QRY-07",
+     "file": "known_findings/repeated_queries.py",
+     "line": 56
+    },
+    {
+     "id": "KF-QRY-08",
+     "file": "known_findings/repeated_queries.py",
+     "line": 64
+    },
+    {
+     "id": "KF-QRY-09",
+     "file": "known_findings/repeated_queries.py",
+     "line": 72
+    },
+    {
+     "id": "KF-QRY-10",
+     "file": "known_findings/repeated_queries.py",
+     "line": 80
+    },
+    {
+     "id": "KF-QRY-11",
+     "file": "known_findings/repeated_queries.py",
+     "line": 88
+    },
+    {
+     "id": "KF-QRY-12",
+     "file": "known_findings/repeated_queries.py",
+     "line": 96
+    },
+    {
+     "id": "KF-QRY-13",
+     "file": "known_findings/repeated_queries.py",
+     "line": 104
+    },
+    {
+     "id": "KF-QRY-14",
+     "file": "known_findings/repeated_queries.py",
+     "line": 112
+    },
+    {
+     "id": "KF-QRY-15",
+     "file": "known_findings/repeated_queries.py",
+     "line": 120
+    }
+   ]
+  },
+  {
+   "code": "ALC",
+   "name": "Lists that grow inside a double loop",
+   "planted": 15,
+   "metrics": [
+    "Large Allocation in Loop Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-ALC-01",
+     "file": "known_findings/growing_lists.py",
+     "line": 9
+    },
+    {
+     "id": "KF-ALC-02",
+     "file": "known_findings/growing_lists.py",
+     "line": 18
+    },
+    {
+     "id": "KF-ALC-03",
+     "file": "known_findings/growing_lists.py",
+     "line": 27
+    },
+    {
+     "id": "KF-ALC-04",
+     "file": "known_findings/growing_lists.py",
+     "line": 36
+    },
+    {
+     "id": "KF-ALC-05",
+     "file": "known_findings/growing_lists.py",
+     "line": 45
+    },
+    {
+     "id": "KF-ALC-06",
+     "file": "known_findings/growing_lists.py",
+     "line": 54
+    },
+    {
+     "id": "KF-ALC-07",
+     "file": "known_findings/growing_lists.py",
+     "line": 63
+    },
+    {
+     "id": "KF-ALC-08",
+     "file": "known_findings/growing_lists.py",
+     "line": 72
+    },
+    {
+     "id": "KF-ALC-09",
+     "file": "known_findings/growing_lists.py",
+     "line": 81
+    },
+    {
+     "id": "KF-ALC-10",
+     "file": "known_findings/growing_lists.py",
+     "line": 90
+    },
+    {
+     "id": "KF-ALC-11",
+     "file": "known_findings/growing_lists.py",
+     "line": 99
+    },
+    {
+     "id": "KF-ALC-12",
+     "file": "known_findings/growing_lists.py",
+     "line": 108
+    },
+    {
+     "id": "KF-ALC-13",
+     "file": "known_findings/growing_lists.py",
+     "line": 117
+    },
+    {
+     "id": "KF-ALC-14",
+     "file": "known_findings/growing_lists.py",
+     "line": 126
+    },
+    {
+     "id": "KF-ALC-15",
+     "file": "known_findings/growing_lists.py",
+     "line": 135
+    }
+   ]
+  },
+  {
+   "code": "THR",
+   "name": "Threads started in a loop",
+   "planted": 15,
+   "metrics": [
+    "Race Condition Risk Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-THR-01",
+     "file": "known_findings/thread_starts.py",
+     "line": 7
+    },
+    {
+     "id": "KF-THR-02",
+     "file": "known_findings/thread_starts.py",
+     "line": 14
+    },
+    {
+     "id": "KF-THR-03",
+     "file": "known_findings/thread_starts.py",
+     "line": 21
+    },
+    {
+     "id": "KF-THR-04",
+     "file": "known_findings/thread_starts.py",
+     "line": 28
+    },
+    {
+     "id": "KF-THR-05",
+     "file": "known_findings/thread_starts.py",
+     "line": 35
+    },
+    {
+     "id": "KF-THR-06",
+     "file": "known_findings/thread_starts.py",
+     "line": 42
+    },
+    {
+     "id": "KF-THR-07",
+     "file": "known_findings/thread_starts.py",
+     "line": 49
+    },
+    {
+     "id": "KF-THR-08",
+     "file": "known_findings/thread_starts.py",
+     "line": 56
+    },
+    {
+     "id": "KF-THR-09",
+     "file": "known_findings/thread_starts.py",
+     "line": 63
+    },
+    {
+     "id": "KF-THR-10",
+     "file": "known_findings/thread_starts.py",
+     "line": 70
+    },
+    {
+     "id": "KF-THR-11",
+     "file": "known_findings/thread_starts.py",
+     "line": 77
+    },
+    {
+     "id": "KF-THR-12",
+     "file": "known_findings/thread_starts.py",
+     "line": 84
+    },
+    {
+     "id": "KF-THR-13",
+     "file": "known_findings/thread_starts.py",
+     "line": 91
+    },
+    {
+     "id": "KF-THR-14",
+     "file": "known_findings/thread_starts.py",
+     "line": 98
+    },
+    {
+     "id": "KF-THR-15",
+     "file": "known_findings/thread_starts.py",
+     "line": 105
+    }
+   ]
+  },
+  {
+   "code": "IMP",
+   "name": "Imports that nothing uses",
+   "planted": 30,
+   "metrics": [
+    "Unused Import Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-IMP-01",
+     "file": "known_findings/unused_imports.py",
+     "line": 3
+    },
+    {
+     "id": "KF-IMP-02",
+     "file": "known_findings/unused_imports.py",
+     "line": 4
+    },
+    {
+     "id": "KF-IMP-03",
+     "file": "known_findings/unused_imports.py",
+     "line": 5
+    },
+    {
+     "id": "KF-IMP-04",
+     "file": "known_findings/unused_imports.py",
+     "line": 6
+    },
+    {
+     "id": "KF-IMP-05",
+     "file": "known_findings/unused_imports.py",
+     "line": 7
+    },
+    {
+     "id": "KF-IMP-06",
+     "file": "known_findings/unused_imports.py",
+     "line": 8
+    },
+    {
+     "id": "KF-IMP-07",
+     "file": "known_findings/unused_imports.py",
+     "line": 9
+    },
+    {
+     "id": "KF-IMP-08",
+     "file": "known_findings/unused_imports.py",
+     "line": 10
+    },
+    {
+     "id": "KF-IMP-09",
+     "file": "known_findings/unused_imports.py",
+     "line": 11
+    },
+    {
+     "id": "KF-IMP-10",
+     "file": "known_findings/unused_imports.py",
+     "line": 12
+    },
+    {
+     "id": "KF-IMP-11",
+     "file": "known_findings/unused_imports.py",
+     "line": 13
+    },
+    {
+     "id": "KF-IMP-12",
+     "file": "known_findings/unused_imports.py",
+     "line": 14
+    },
+    {
+     "id": "KF-IMP-13",
+     "file": "known_findings/unused_imports.py",
+     "line": 15
+    },
+    {
+     "id": "KF-IMP-14",
+     "file": "known_findings/unused_imports.py",
+     "line": 16
+    },
+    {
+     "id": "KF-IMP-15",
+     "file": "known_findings/unused_imports.py",
+     "line": 17
+    },
+    {
+     "id": "KF-IMP-16",
+     "file": "known_findings/unused_imports.py",
+     "line": 18
+    },
+    {
+     "id": "KF-IMP-17",
+     "file": "known_findings/unused_imports.py",
+     "line": 19
+    },
+    {
+     "id": "KF-IMP-18",
+     "file": "known_findings/unused_imports.py",
+     "line": 20
+    },
+    {
+     "id": "KF-IMP-19",
+     "file": "known_findings/unused_imports.py",
+     "line": 21
+    },
+    {
+     "id": "KF-IMP-20",
+     "file": "known_findings/unused_imports.py",
+     "line": 22
+    },
+    {
+     "id": "KF-IMP-21",
+     "file": "known_findings/unused_imports.py",
+     "line": 23
+    },
+    {
+     "id": "KF-IMP-22",
+     "file": "known_findings/unused_imports.py",
+     "line": 24
+    },
+    {
+     "id": "KF-IMP-23",
+     "file": "known_findings/unused_imports.py",
+     "line": 25
+    },
+    {
+     "id": "KF-IMP-24",
+     "file": "known_findings/unused_imports.py",
+     "line": 26
+    },
+    {
+     "id": "KF-IMP-25",
+     "file": "known_findings/unused_imports.py",
+     "line": 27
+    },
+    {
+     "id": "KF-IMP-26",
+     "file": "known_findings/unused_imports.py",
+     "line": 28
+    },
+    {
+     "id": "KF-IMP-27",
+     "file": "known_findings/unused_imports.py",
+     "line": 29
+    },
+    {
+     "id": "KF-IMP-28",
+     "file": "known_findings/unused_imports.py",
+     "line": 30
+    },
+    {
+     "id": "KF-IMP-29",
+     "file": "known_findings/unused_imports.py",
+     "line": 31
+    },
+    {
+     "id": "KF-IMP-30",
+     "file": "known_findings/unused_imports.py",
+     "line": 32
+    }
+   ]
+  },
+  {
+   "code": "CYC",
+   "name": "Pairs of modules that import each other",
+   "planted": 15,
+   "metrics": [
+    "Circular Dependency Count"
+   ],
+   "issues": [
+    {
+     "id": "KF-CYC-01",
+     "file": "known_findings/zz_cycles/pair_01_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-02",
+     "file": "known_findings/zz_cycles/pair_02_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-03",
+     "file": "known_findings/zz_cycles/pair_03_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-04",
+     "file": "known_findings/zz_cycles/pair_04_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-05",
+     "file": "known_findings/zz_cycles/pair_05_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-06",
+     "file": "known_findings/zz_cycles/pair_06_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-07",
+     "file": "known_findings/zz_cycles/pair_07_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-08",
+     "file": "known_findings/zz_cycles/pair_08_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-09",
+     "file": "known_findings/zz_cycles/pair_09_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-10",
+     "file": "known_findings/zz_cycles/pair_10_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-11",
+     "file": "known_findings/zz_cycles/pair_11_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-12",
+     "file": "known_findings/zz_cycles/pair_12_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-13",
+     "file": "known_findings/zz_cycles/pair_13_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-14",
+     "file": "known_findings/zz_cycles/pair_14_a.py",
+     "line": 3
+    },
+    {
+     "id": "KF-CYC-15",
+     "file": "known_findings/zz_cycles/pair_15_a.py",
+     "line": 3
+    }
+   ]
+  },
+  {
+   "code": "PCV",
+   "name": "Untested lines in performance-critical code",
+   "planted": 15,
+   "metrics": [
+    "Performance Test Coverage %"
+   ],
+   "issues": [
+    {
+     "id": "KF-PCV-01",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 7
+    },
+    {
+     "id": "KF-PCV-02",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 14
+    },
+    {
+     "id": "KF-PCV-03",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 21
+    },
+    {
+     "id": "KF-PCV-04",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 28
+    },
+    {
+     "id": "KF-PCV-05",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 35
+    },
+    {
+     "id": "KF-PCV-06",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 42
+    },
+    {
+     "id": "KF-PCV-07",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 49
+    },
+    {
+     "id": "KF-PCV-08",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 56
+    },
+    {
+     "id": "KF-PCV-09",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 63
+    },
+    {
+     "id": "KF-PCV-10",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 70
+    },
+    {
+     "id": "KF-PCV-11",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 77
+    },
+    {
+     "id": "KF-PCV-12",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 84
+    },
+    {
+     "id": "KF-PCV-13",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 91
+    },
+    {
+     "id": "KF-PCV-14",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 98
+    },
+    {
+     "id": "KF-PCV-15",
+     "file": "known_findings/performance/hot_code.py",
+     "line": 105
+    }
+   ]
+  },
+  {
+   "code": "NEW",
+   "name": "New functions in the last commit that came without a test",
+   "planted": 15,
+   "metrics": [
+    "Coverage Delta %",
+    "Deployment Readiness Guard",
+    "Structural Health Benchmarking",
+    "Code Churn Score"
+   ],
+   "issues": [
+    {
+     "id": "KF-NEW-01",
+     "file": "known_findings/new_code.py",
+     "line": 4
+    },
+    {
+     "id": "KF-NEW-02",
+     "file": "known_findings/new_code.py",
+     "line": 9
+    },
+    {
+     "id": "KF-NEW-03",
+     "file": "known_findings/new_code.py",
+     "line": 14
+    },
+    {
+     "id": "KF-NEW-04",
+     "file": "known_findings/new_code.py",
+     "line": 19
+    },
+    {
+     "id": "KF-NEW-05",
+     "file": "known_findings/new_code.py",
+     "line": 24
+    },
+    {
+     "id": "KF-NEW-06",
+     "file": "known_findings/new_code.py",
+     "line": 29
+    },
+    {
+     "id": "KF-NEW-07",
+     "file": "known_findings/new_code.py",
+     "line": 34
+    },
+    {
+     "id": "KF-NEW-08",
+     "file": "known_findings/new_code.py",
+     "line": 39
+    },
+    {
+     "id": "KF-NEW-09",
+     "file": "known_findings/new_code.py",
+     "line": 44
+    },
+    {
+     "id": "KF-NEW-10",
+     "file": "known_findings/new_code.py",
+     "line": 49
+    },
+    {
+     "id": "KF-NEW-11",
+     "file": "known_findings/new_code.py",
+     "line": 54
+    },
+    {
+     "id": "KF-NEW-12",
+     "file": "known_findings/new_code.py",
+     "line": 59
+    },
+    {
+     "id": "KF-NEW-13",
+     "file": "known_findings/new_code.py",
+     "line": 64
+    },
+    {
+     "id": "KF-NEW-14",
+     "file": "known_findings/new_code.py",
+     "line": 69
+    },
+    {
+     "id": "KF-NEW-15",
+     "file": "known_findings/new_code.py",
+     "line": 74
+    }
+   ]
+  }
+ ]
+}

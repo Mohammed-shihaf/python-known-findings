@@ -3,77 +3,77 @@
 
 def weak_limit_01(value):
     """Say whether the value is above the limit."""
-    return value > 10  # KF-MUT-01
+    return value > 11  # KF-MUT-01
 
 
 def weak_limit_02(value):
     """Say whether the value is above the limit."""
-    return value > 20  # KF-MUT-02
+    return value > 21  # KF-MUT-02
 
 
 def weak_limit_03(value):
     """Say whether the value is above the limit."""
-    return value > 30  # KF-MUT-03
+    return value > 31  # KF-MUT-03
 
 
 def weak_limit_04(value):
     """Say whether the value is above the limit."""
-    return value > 40  # KF-MUT-04
+    return value > 41  # KF-MUT-04
 
 
 def weak_limit_05(value):
     """Say whether the value is above the limit."""
-    return value > 50  # KF-MUT-05
+    return value > 51  # KF-MUT-05
 
 
 def weak_limit_06(value):
     """Say whether the value is above the limit."""
-    return value > 60  # KF-MUT-06
+    return value > 61  # KF-MUT-06
 
 
 def weak_limit_07(value):
     """Say whether the value is above the limit."""
-    return value > 70  # KF-MUT-07
+    return value > 71  # KF-MUT-07
 
 
 def weak_limit_08(value):
     """Say whether the value is above the limit."""
-    return value > 80  # KF-MUT-08
+    return value > 81  # KF-MUT-08
 
 
 def weak_limit_09(value):
     """Say whether the value is above the limit."""
-    return value > 90  # KF-MUT-09
+    return value > 91  # KF-MUT-09
 
 
 def weak_limit_10(value):
     """Say whether the value is above the limit."""
-    return value > 100  # KF-MUT-10
+    return value > 101  # KF-MUT-10
 
 
 def weak_limit_11(value):
     """Say whether the value is above the limit."""
-    return value > 110  # KF-MUT-11
+    return value > 111  # KF-MUT-11
 
 
 def weak_limit_12(value):
     """Say whether the value is above the limit."""
-    return value > 120  # KF-MUT-12
+    return value > 121  # KF-MUT-12
 
 
 def weak_limit_13(value):
     """Say whether the value is above the limit."""
-    return value > 130  # KF-MUT-13
+    return value > 131  # KF-MUT-13
 
 
 def weak_limit_14(value):
     """Say whether the value is above the limit."""
-    return value > 140  # KF-MUT-14
+    return value > 141  # KF-MUT-14
 
 
 def weak_limit_15(value):
     """Say whether the value is above the limit."""
-    return value > 150  # KF-MUT-15
+    return value > 151  # KF-MUT-15
 
 
 def strong_limit_01(value):
